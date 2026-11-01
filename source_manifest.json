@@ -1,0 +1,84 @@
+[
+  {
+    "name": "cran_packages",
+    "requested_url": "https://cran.r-project.org/src/contrib/PACKAGES.gz",
+    "status": 200,
+    "url": "https://cran.r-project.org/src/contrib/PACKAGES.gz",
+    "headers": {
+      "Content-Type": "application/x-gzip",
+      "Last-Modified": "Mon, 26 Oct 2026 04:31:13 GMT",
+      "ETag": "\"1de210-65eb6cccf9e7c\""
+    },
+    "bytes": 1958416,
+    "sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+    "retrieved_at_utc": "2026-10-26T04:47:26.535517+00:00",
+    "retrieved_at_shanghai": "2026-10-26T12:47:26.535555+08:00"
+  },
+  {
+    "name": "pypi_docs",
+    "requested_url": "https://docs.pypi.org/api/json/",
+    "status": 200,
+    "url": "https://docs.pypi.org/api/json/",
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Last-Modified": "Sun, 25 Oct 2026 21:27:55 GMT",
+      "ETag": "\"d6e48f50e0bc1909fac6c0a922412492\""
+    },
+    "bytes": 128020,
+    "sha256": "e67a77830248bbba4e04cb3446f4de34f8ea65fae9b703dfbb24e6f366a51513",
+    "retrieved_at_utc": "2026-10-26T04:47:25.339396+00:00",
+    "retrieved_at_shanghai": "2026-10-26T12:47:25.339753+08:00"
+  },
+  {
+    "name": "zenodo_npm",
+    "requested_url": "https://zenodo.org/api/records/1193578",
+    "status": 200,
+    "url": "https://zenodo.org/api/records/1193578",
+    "headers": {
+      "Content-Type": "application/json",
+      "Last-Modified": null,
+      "ETag": "W/\"5\""
+    },
+    "bytes": 4425,
+    "sha256": "068cf8d42f05924f872edf3b1a2b6415095593f2d342e77dd84794692a5da061",
+    "retrieved_at_utc": "2026-10-26T04:47:25.446104+00:00",
+    "retrieved_at_shanghai": "2026-10-26T12:47:25.446143+08:00",
+    "title": "Replication Package for \"On the impact of security vulnerabilities in the npm package dependency network",
+    "files": [
+      {
+        "key": "replicationpackage.tar.xz",
+        "size": 183195384,
+        "checksum": "md5:24866e84f58b1a3455cbebeeec4f91db",
+        "links": {
+          "self": "https://zenodo.org/api/records/1193578/files/replicationpackage.tar.xz/content"
+        }
+      }
+    ]
+  },
+  {
+    "name": "zenodo_seven",
+    "requested_url": "https://zenodo.org/api/records/808273",
+    "status": 200,
+    "url": "https://zenodo.org/api/records/808273",
+    "headers": {
+      "Content-Type": "application/json",
+      "Last-Modified": null,
+      "ETag": "W/\"17\""
+    },
+    "bytes": 6922,
+    "sha256": "6f17586109c7a5e6cb95a4e99000b599cfd39c27bd09a7c1c044c96955e1398b",
+    "retrieved_at_utc": "2026-10-26T04:47:27.746726+00:00",
+    "retrieved_at_shanghai": "2026-10-26T12:47:27.746751+08:00",
+    "title": "Libraries.io Open Source Repository and Dependency Metadata",
+    "files": [
+      {
+        "key": "Libraries.io-open-data-1.0.0.zip",
+        "size": 5894601554,
+        "checksum": "md5:be8015f7e70481da6b43af63372be626",
+        "links": {
+          "self": "https://zenodo.org/api/records/808273/files/Libraries.io-open-data-1.0.0.zip/content"
+        }
+      }
+    ]
+  }
+]

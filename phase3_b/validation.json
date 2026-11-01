@@ -1,0 +1,127 @@
+{
+  "independent_networkx_ancestor_checks_top_targets": 15,
+  "removed_edge_types_sampled": 99,
+  "progress_prettyunits_paths": [
+    {
+      "path": [
+        "SpatialKDE",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "crownsegmentr",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "fastcpd",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "hmcdm",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "rayimage",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "readxl",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "rema",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    },
+    {
+      "path": [
+        "vroom",
+        "progress",
+        "prettyunits"
+      ],
+      "types": [
+        [
+          "LinkingTo"
+        ],
+        [
+          "Imports"
+        ]
+      ]
+    }
+  ],
+  "checks_passed": true
+}

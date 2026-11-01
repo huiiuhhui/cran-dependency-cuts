@@ -1,0 +1,296 @@
+{
+ "hubs": [
+  {
+   "sampled": 300,
+   "share_lambda1": 0.287,
+   "median": 2.0,
+   "p90": 7,
+   "max": 24,
+   "target": "rlang",
+   "coverage": 13667,
+   "in_degree": 4002,
+   "best_single_in_edge_loss": 92
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.287,
+   "median": 3.0,
+   "p90": 8,
+   "max": 19,
+   "target": "cli",
+   "coverage": 13502,
+   "in_degree": 1815,
+   "best_single_in_edge_loss": 354
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.35,
+   "median": 2.0,
+   "p90": 7,
+   "max": 12,
+   "target": "lifecycle",
+   "coverage": 13009,
+   "in_degree": 760,
+   "best_single_in_edge_loss": 463
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.323,
+   "median": 2.0,
+   "p90": 7,
+   "max": 15,
+   "target": "glue",
+   "coverage": 12694,
+   "in_degree": 989,
+   "best_single_in_edge_loss": 597
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.403,
+   "median": 2.0,
+   "p90": 4,
+   "max": 13,
+   "target": "R6",
+   "coverage": 12315,
+   "in_degree": 700,
+   "best_single_in_edge_loss": 1891
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.393,
+   "median": 2.0,
+   "p90": 6,
+   "max": 13,
+   "target": "vctrs",
+   "coverage": 12069,
+   "in_degree": 380,
+   "best_single_in_edge_loss": 1534
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.457,
+   "median": 2.0,
+   "p90": 4,
+   "max": 11,
+   "target": "Rcpp",
+   "coverage": 11917,
+   "in_degree": 3425,
+   "best_single_in_edge_loss": 242
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.373,
+   "median": 2.0,
+   "p90": 6,
+   "max": 12,
+   "target": "magrittr",
+   "coverage": 11315,
+   "in_degree": 2270,
+   "best_single_in_edge_loss": 532
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.517,
+   "median": 1.0,
+   "p90": 3,
+   "max": 9,
+   "target": "withr",
+   "coverage": 11159,
+   "in_degree": 399,
+   "best_single_in_edge_loss": 2065
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.537,
+   "median": 1.0,
+   "p90": 3,
+   "max": 9,
+   "target": "cpp11",
+   "coverage": 9943,
+   "in_degree": 118,
+   "best_single_in_edge_loss": 2807
+  }
+ ],
+ "bridges": [
+  {
+   "sampled": 300,
+   "share_lambda1": 0.573,
+   "median": 1.0,
+   "p90": 3,
+   "max": 8,
+   "edge": "ggplot2->scales",
+   "dependents_behind": 6980
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.707,
+   "median": 1.0,
+   "p90": 2,
+   "max": 4,
+   "edge": "rmarkdown->bslib",
+   "dependents_behind": 2985
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.98,
+   "median": 1.0,
+   "p90": 1,
+   "max": 3,
+   "edge": "car->pbkrtest",
+   "dependents_behind": 809
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.997,
+   "median": 1.0,
+   "p90": 1,
+   "max": 2,
+   "edge": "ggplot2->isoband",
+   "dependents_behind": 6980
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 1.0,
+   "median": 1.0,
+   "p90": 1,
+   "max": 1,
+   "edge": "pillar->utf8",
+   "dependents_behind": 8374
+  },
+  {
+   "sampled": 265,
+   "share_lambda1": 0.951,
+   "median": 1,
+   "p90": 1,
+   "max": 6,
+   "edge": "caret->recipes",
+   "dependents_behind": 265
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.993,
+   "median": 1.0,
+   "p90": 1,
+   "max": 2,
+   "edge": "readr->vroom",
+   "dependents_behind": 1645
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.5,
+   "median": 1.5,
+   "p90": 3,
+   "max": 8,
+   "edge": "shiny->bslib",
+   "dependents_behind": 1530
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.957,
+   "median": 1.0,
+   "p90": 1,
+   "max": 3,
+   "edge": "openssl->askpass",
+   "dependents_behind": 3164
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.86,
+   "median": 1.0,
+   "p90": 2,
+   "max": 3,
+   "edge": "ggplot2->S7",
+   "dependents_behind": 6980
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.97,
+   "median": 1.0,
+   "p90": 1,
+   "max": 2,
+   "edge": "ggpubr->rstatix",
+   "dependents_behind": 339
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.83,
+   "median": 1.0,
+   "p90": 2,
+   "max": 6,
+   "edge": "htmlwidgets->rmarkdown",
+   "dependents_behind": 2530
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.853,
+   "median": 1.0,
+   "p90": 2,
+   "max": 5,
+   "edge": "stringr->stringi",
+   "dependents_behind": 6848
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.963,
+   "median": 1.0,
+   "p90": 1,
+   "max": 3,
+   "edge": "sf->classInt",
+   "dependents_behind": 1183
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.683,
+   "median": 1.0,
+   "p90": 2,
+   "max": 3,
+   "edge": "tibble->pkgconfig",
+   "dependents_behind": 8334
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.643,
+   "median": 1.0,
+   "p90": 2,
+   "max": 5,
+   "edge": "htmlwidgets->knitr",
+   "dependents_behind": 2530
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.683,
+   "median": 1.0,
+   "p90": 2,
+   "max": 5,
+   "edge": "dplyr->generics",
+   "dependents_behind": 7093
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.707,
+   "median": 1.0,
+   "p90": 2,
+   "max": 5,
+   "edge": "ggplot2->gtable",
+   "dependents_behind": 6980
+  },
+  {
+   "sampled": 300,
+   "share_lambda1": 0.993,
+   "median": 1.0,
+   "p90": 1,
+   "max": 2,
+   "edge": "scales->labeling",
+   "dependents_behind": 7349
+  },
+  {
+   "sampled": 148,
+   "share_lambda1": 0.973,
+   "median": 1.0,
+   "p90": 1,
+   "max": 2,
+   "edge": "fda->fds",
+   "dependents_behind": 148
+  }
+ ]
+}

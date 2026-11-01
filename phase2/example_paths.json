@@ -1,0 +1,114 @@
+[
+  {
+    "path": [
+      "ggplot2",
+      "isoband",
+      "cpp11"
+    ],
+    "declarations": [
+      {
+        "source": "ggplot2",
+        "target": "isoband",
+        "dependency_type": "Imports",
+        "constraint": ""
+      },
+      {
+        "source": "isoband",
+        "target": "cpp11",
+        "dependency_type": "LinkingTo",
+        "constraint": ""
+      }
+    ]
+  },
+  {
+    "path": [
+      "tidyr",
+      "cpp11"
+    ],
+    "declarations": [
+      {
+        "source": "tidyr",
+        "target": "cpp11",
+        "dependency_type": "LinkingTo",
+        "constraint": ">= 0.4.0"
+      }
+    ]
+  },
+  {
+    "path": [
+      "lubridate",
+      "timechange",
+      "cpp11"
+    ],
+    "declarations": [
+      {
+        "source": "lubridate",
+        "target": "timechange",
+        "dependency_type": "Imports",
+        "constraint": ">= 0.4.0"
+      },
+      {
+        "source": "timechange",
+        "target": "cpp11",
+        "dependency_type": "LinkingTo",
+        "constraint": ">= 0.2.7"
+      }
+    ]
+  },
+  {
+    "path": [
+      "dplyr",
+      "tibble",
+      "pkgconfig"
+    ],
+    "declarations": [
+      {
+        "source": "dplyr",
+        "target": "tibble",
+        "dependency_type": "Imports",
+        "constraint": ">= 3.2.0"
+      },
+      {
+        "source": "tibble",
+        "target": "pkgconfig",
+        "dependency_type": "Imports",
+        "constraint": ""
+      }
+    ]
+  },
+  {
+    "path": [
+      "tibble",
+      "pkgconfig"
+    ],
+    "declarations": [
+      {
+        "source": "tibble",
+        "target": "pkgconfig",
+        "dependency_type": "Imports",
+        "constraint": ""
+      }
+    ]
+  },
+  {
+    "path": [
+      "tidyr",
+      "tibble",
+      "pkgconfig"
+    ],
+    "declarations": [
+      {
+        "source": "tidyr",
+        "target": "tibble",
+        "dependency_type": "Imports",
+        "constraint": ">= 2.1.1"
+      },
+      {
+        "source": "tibble",
+        "target": "pkgconfig",
+        "dependency_type": "Imports",
+        "constraint": ""
+      }
+    ]
+  }
+]

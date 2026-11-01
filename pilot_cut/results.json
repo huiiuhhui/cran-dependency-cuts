@@ -1,0 +1,413 @@
+{
+ "K": 20,
+ "random_trials": 100,
+ "seed": 20261101,
+ "main": {
+  "reachable_pairs": 697982,
+  "edges": 119772,
+  "edges_zero_single_effect": 48954,
+  "single_rank": [
+   {
+    "edge": "ggplot2->scales",
+    "single_loss": 17326
+   },
+   {
+    "edge": "rmarkdown->bslib",
+    "single_loss": 13098
+   },
+   {
+    "edge": "car->pbkrtest",
+    "single_loss": 13090
+   },
+   {
+    "edge": "htmlwidgets->rmarkdown",
+    "single_loss": 11898
+   },
+   {
+    "edge": "ggplot2->isoband",
+    "single_loss": 9717
+   },
+   {
+    "edge": "pbkrtest->doBy",
+    "single_loss": 9341
+   },
+   {
+    "edge": "bslib->sass",
+    "single_loss": 9123
+   },
+   {
+    "edge": "ggpubr->rstatix",
+    "single_loss": 8418
+   },
+   {
+    "edge": "pillar->utf8",
+    "single_loss": 8362
+   },
+   {
+    "edge": "rstatix->car",
+    "single_loss": 8129
+   },
+   {
+    "edge": "scales->labeling",
+    "single_loss": 7316
+   },
+   {
+    "edge": "caret->recipes",
+    "single_loss": 7085
+   },
+   {
+    "edge": "readr->vroom",
+    "single_loss": 6951
+   },
+   {
+    "edge": "scales->farver",
+    "single_loss": 6547
+   },
+   {
+    "edge": "ggplot2->S7",
+    "single_loss": 5838
+   },
+   {
+    "edge": "doBy->forecast",
+    "single_loss": 5802
+   },
+   {
+    "edge": "openssl->askpass",
+    "single_loss": 5719
+   },
+   {
+    "edge": "scales->RColorBrewer",
+    "single_loss": 5686
+   },
+   {
+    "edge": "httr->openssl",
+    "single_loss": 5546
+   },
+   {
+    "edge": "stringr->stringi",
+    "single_loss": 5544
+   }
+  ],
+  "single_rank_cum": [
+   17326,
+   30567,
+   43657,
+   48789,
+   58424,
+   59190,
+   62745,
+   68160,
+   76354,
+   76786,
+   80719,
+   88637,
+   95588,
+   98712,
+   104368,
+   104563,
+   110282,
+   112802,
+   114682,
+   120035
+  ],
+  "greedy": [
+   {
+    "edge": "ggplot2->scales",
+    "cum_loss": 17326
+   },
+   {
+    "edge": "rmarkdown->bslib",
+    "cum_loss": 30567
+   },
+   {
+    "edge": "car->pbkrtest",
+    "cum_loss": 43657
+   },
+   {
+    "edge": "ggplot2->isoband",
+    "cum_loss": 53292
+   },
+   {
+    "edge": "pillar->utf8",
+    "cum_loss": 61486
+   },
+   {
+    "edge": "caret->recipes",
+    "cum_loss": 69551
+   },
+   {
+    "edge": "readr->vroom",
+    "cum_loss": 76502
+   },
+   {
+    "edge": "shiny->bslib",
+    "cum_loss": 82536
+   },
+   {
+    "edge": "openssl->askpass",
+    "cum_loss": 88255
+   },
+   {
+    "edge": "ggplot2->S7",
+    "cum_loss": 93926
+   },
+   {
+    "edge": "ggpubr->rstatix",
+    "cum_loss": 99357
+   },
+   {
+    "edge": "htmlwidgets->rmarkdown",
+    "cum_loss": 104745
+   },
+   {
+    "edge": "stringr->stringi",
+    "cum_loss": 110098
+   },
+   {
+    "edge": "sf->classInt",
+    "cum_loss": 115203
+   },
+   {
+    "edge": "tibble->pkgconfig",
+    "cum_loss": 120269
+   },
+   {
+    "edge": "htmlwidgets->knitr",
+    "cum_loss": 125214
+   },
+   {
+    "edge": "dplyr->generics",
+    "cum_loss": 129592
+   },
+   {
+    "edge": "ggplot2->gtable",
+    "cum_loss": 133621
+   },
+   {
+    "edge": "scales->labeling",
+    "cum_loss": 137418
+   },
+   {
+    "edge": "fda->fds",
+    "cum_loss": 140658
+   }
+  ],
+  "random_cum_K": {
+   "min": 22,
+   "median": 83,
+   "max": 692
+  }
+ },
+ "side": {
+  "reachable_pairs": 672740,
+  "edges": 116723,
+  "edges_zero_single_effect": 46770,
+  "single_rank": [
+   {
+    "edge": "ggplot2->scales",
+    "single_loss": 17339
+   },
+   {
+    "edge": "rmarkdown->bslib",
+    "single_loss": 13109
+   },
+   {
+    "edge": "car->pbkrtest",
+    "single_loss": 12425
+   },
+   {
+    "edge": "htmlwidgets->rmarkdown",
+    "single_loss": 11902
+   },
+   {
+    "edge": "bslib->sass",
+    "single_loss": 9133
+   },
+   {
+    "edge": "pbkrtest->doBy",
+    "single_loss": 8770
+   },
+   {
+    "edge": "pillar->utf8",
+    "single_loss": 8362
+   },
+   {
+    "edge": "ggpubr->rstatix",
+    "single_loss": 8057
+   },
+   {
+    "edge": "rstatix->car",
+    "single_loss": 7732
+   },
+   {
+    "edge": "scales->labeling",
+    "single_loss": 7315
+   },
+   {
+    "edge": "caret->recipes",
+    "single_loss": 7085
+   },
+   {
+    "edge": "ggplot2->isoband",
+    "single_loss": 6921
+   },
+   {
+    "edge": "scales->farver",
+    "single_loss": 6546
+   },
+   {
+    "edge": "readr->vroom",
+    "single_loss": 6307
+   },
+   {
+    "edge": "ggplot2->S7",
+    "single_loss": 5836
+   },
+   {
+    "edge": "openssl->askpass",
+    "single_loss": 5719
+   },
+   {
+    "edge": "scales->RColorBrewer",
+    "single_loss": 5685
+   },
+   {
+    "edge": "httr->openssl",
+    "single_loss": 5546
+   },
+   {
+    "edge": "stringr->stringi",
+    "single_loss": 5544
+   },
+   {
+    "edge": "tibble->pkgconfig",
+    "single_loss": 5543
+   }
+  ],
+  "single_rank_cum": [
+   17339,
+   30591,
+   43016,
+   48148,
+   51704,
+   52446,
+   60640,
+   65881,
+   66294,
+   70227,
+   78001,
+   84740,
+   87864,
+   94193,
+   99847,
+   105566,
+   108086,
+   109966,
+   115319,
+   120619
+  ],
+  "greedy": [
+   {
+    "edge": "ggplot2->scales",
+    "cum_loss": 17339
+   },
+   {
+    "edge": "rmarkdown->bslib",
+    "cum_loss": 30591
+   },
+   {
+    "edge": "car->pbkrtest",
+    "cum_loss": 43016
+   },
+   {
+    "edge": "pillar->utf8",
+    "cum_loss": 51210
+   },
+   {
+    "edge": "caret->recipes",
+    "cum_loss": 59131
+   },
+   {
+    "edge": "ggplot2->isoband",
+    "cum_loss": 65885
+   },
+   {
+    "edge": "readr->vroom",
+    "cum_loss": 72214
+   },
+   {
+    "edge": "shiny->bslib",
+    "cum_loss": 78249
+   },
+   {
+    "edge": "openssl->askpass",
+    "cum_loss": 83968
+   },
+   {
+    "edge": "ggplot2->S7",
+    "cum_loss": 89637
+   },
+   {
+    "edge": "htmlwidgets->rmarkdown",
+    "cum_loss": 95025
+   },
+   {
+    "edge": "stringr->stringi",
+    "cum_loss": 100378
+   },
+   {
+    "edge": "tibble->pkgconfig",
+    "cum_loss": 105678
+   },
+   {
+    "edge": "ggpubr->rstatix",
+    "cum_loss": 110935
+   },
+   {
+    "edge": "sf->classInt",
+    "cum_loss": 116040
+   },
+   {
+    "edge": "htmlwidgets->knitr",
+    "cum_loss": 120985
+   },
+   {
+    "edge": "dplyr->generics",
+    "cum_loss": 125363
+   },
+   {
+    "edge": "ggplot2->gtable",
+    "cum_loss": 129390
+   },
+   {
+    "edge": "scales->labeling",
+    "cum_loss": 133187
+   },
+   {
+    "edge": "fda->fds",
+    "cum_loss": 136427
+   }
+  ],
+  "random_cum_K": {
+   "min": 15,
+   "median": 88,
+   "max": 2253
+  }
+ },
+ "main_gr_in_side": {
+  "edges_present": 20,
+  "loss": 136427
+ },
+ "main_top_in_side": {
+  "edges_present": 20,
+  "loss": 115496
+ },
+ "side_gr_in_main": {
+  "edges_present": 20,
+  "loss": 140658
+ },
+ "side_top_in_main": {
+  "edges_present": 20,
+  "loss": 124906
+ }
+}

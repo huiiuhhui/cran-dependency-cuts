@@ -1,0 +1,130 @@
+{
+ "date": "2023-11-01",
+ "url": "https://packagemanager.posit.co/cran/2023-11-01/src/contrib/PACKAGES.gz",
+ "sha256": "b9a1889d3c203e5c3e92a18e343312c333b50a89a6aaf30222b443b5fb17e82e",
+ "bytes": 864355,
+ "records": 19978,
+ "path_records_excluded": 15,
+ "unparsed_tokens": 0,
+ "nodes": 19963,
+ "edges": 86706,
+ "reachable_pairs": 558008,
+ "greedy_pct": 24.7,
+ "greedy": [
+  {
+   "edge": "nloptr->testthat",
+   "gain": 25104,
+   "cum_loss": 25104
+  },
+  {
+   "edge": "ggplot2->scales",
+   "gain": 18822,
+   "cum_loss": 43926
+  },
+  {
+   "edge": "ggplot2->mgcv",
+   "gain": 10557,
+   "cum_loss": 54483
+  },
+  {
+   "edge": "htmlwidgets->rmarkdown",
+   "gain": 10219,
+   "cum_loss": 64702
+  },
+  {
+   "edge": "ggplot2->tibble",
+   "gain": 9944,
+   "cum_loss": 74646
+  },
+  {
+   "edge": "caret->recipes",
+   "gain": 5937,
+   "cum_loss": 80583
+  },
+  {
+   "edge": "pillar->utf8",
+   "gain": 5522,
+   "cum_loss": 86105
+  },
+  {
+   "edge": "bslib->sass",
+   "gain": 5082,
+   "cum_loss": 91187
+  },
+  {
+   "edge": "httr->openssl",
+   "gain": 4975,
+   "cum_loss": 96162
+  },
+  {
+   "edge": "ggplot2->isoband",
+   "gain": 4849,
+   "cum_loss": 101011
+  },
+  {
+   "edge": "readr->vroom",
+   "gain": 4750,
+   "cum_loss": 105761
+  },
+  {
+   "edge": "scales->munsell",
+   "gain": 4507,
+   "cum_loss": 110268
+  },
+  {
+   "edge": "stringr->stringi",
+   "gain": 4450,
+   "cum_loss": 114718
+  },
+  {
+   "edge": "car->pbkrtest",
+   "gain": 4251,
+   "cum_loss": 118969
+  },
+  {
+   "edge": "htmlwidgets->knitr",
+   "gain": 3353,
+   "cum_loss": 122322
+  },
+  {
+   "edge": "tibble->pkgconfig",
+   "gain": 3272,
+   "cum_loss": 125594
+  },
+  {
+   "edge": "Hmisc->rmarkdown",
+   "gain": 3214,
+   "cum_loss": 128808
+  },
+  {
+   "edge": "ggpubr->rstatix",
+   "gain": 3068,
+   "cum_loss": 131876
+  },
+  {
+   "edge": "sf->classInt",
+   "gain": 2985,
+   "cum_loss": 134861
+  },
+  {
+   "edge": "fda->fds",
+   "gain": 2946,
+   "cum_loss": 137807
+  }
+ ],
+ "overlap_with_2026_greedy": [
+  "car->pbkrtest",
+  "caret->recipes",
+  "fda->fds",
+  "ggplot2->isoband",
+  "ggplot2->scales",
+  "ggpubr->rstatix",
+  "htmlwidgets->knitr",
+  "htmlwidgets->rmarkdown",
+  "pillar->utf8",
+  "readr->vroom",
+  "sf->classInt",
+  "stringr->stringi",
+  "tibble->pkgconfig"
+ ]
+}

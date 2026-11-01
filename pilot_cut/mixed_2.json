@@ -1,0 +1,105 @@
+{
+ "node_cost": 2,
+ "budget": 20,
+ "base": 697982,
+ "steps": [
+  {
+   "kind": "edge",
+   "what": "ggplot2->scales",
+   "gain": 17326,
+   "spent": 1,
+   "cum_pct": 2.48
+  },
+  {
+   "kind": "edge",
+   "what": "rmarkdown->bslib",
+   "gain": 13241,
+   "spent": 2,
+   "cum_pct": 4.38
+  },
+  {
+   "kind": "edge",
+   "what": "car->pbkrtest",
+   "gain": 13090,
+   "spent": 3,
+   "cum_pct": 6.25
+  },
+  {
+   "kind": "edge",
+   "what": "ggplot2->isoband",
+   "gain": 9635,
+   "spent": 4,
+   "cum_pct": 7.64
+  },
+  {
+   "kind": "edge",
+   "what": "pillar->utf8",
+   "gain": 8194,
+   "spent": 5,
+   "cum_pct": 8.81
+  },
+  {
+   "kind": "edge",
+   "what": "caret->recipes",
+   "gain": 8065,
+   "spent": 6,
+   "cum_pct": 9.96
+  },
+  {
+   "kind": "edge",
+   "what": "readr->vroom",
+   "gain": 6951,
+   "spent": 7,
+   "cum_pct": 10.96
+  },
+  {
+   "kind": "node",
+   "what": "rlang",
+   "gain": 13667,
+   "spent": 9,
+   "cum_pct": 12.92
+  },
+  {
+   "kind": "node",
+   "what": "cli",
+   "gain": 13279,
+   "spent": 11,
+   "cum_pct": 14.82
+  },
+  {
+   "kind": "node",
+   "what": "lifecycle",
+   "gain": 12771,
+   "spent": 13,
+   "cum_pct": 16.65
+  },
+  {
+   "kind": "node",
+   "what": "glue",
+   "gain": 12694,
+   "spent": 15,
+   "cum_pct": 18.47
+  },
+  {
+   "kind": "edge",
+   "what": "shiny->bslib",
+   "gain": 6034,
+   "spent": 16,
+   "cum_pct": 19.33
+  },
+  {
+   "kind": "node",
+   "what": "vctrs",
+   "gain": 11975,
+   "spent": 18,
+   "cum_pct": 21.05
+  },
+  {
+   "kind": "node",
+   "what": "Rcpp",
+   "gain": 11917,
+   "spent": 20,
+   "cum_pct": 22.76
+  }
+ ]
+}

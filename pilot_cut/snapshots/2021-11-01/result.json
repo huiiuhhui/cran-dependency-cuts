@@ -1,0 +1,127 @@
+{
+ "date": "2021-11-01",
+ "url": "https://packagemanager.posit.co/cran/2021-11-01/src/contrib/PACKAGES.gz",
+ "sha256": "5c07836f9815be3af3bd3a9563ceb42c2692cb9761ef58f11ba94f0141a3db4d",
+ "bytes": 743375,
+ "records": 18389,
+ "path_records_excluded": 32,
+ "unparsed_tokens": 0,
+ "nodes": 18357,
+ "edges": 71885,
+ "reachable_pairs": 463811,
+ "greedy_pct": 30.34,
+ "greedy": [
+  {
+   "edge": "quantreg->conquer",
+   "gain": 32904,
+   "cum_loss": 32904
+  },
+  {
+   "edge": "ggplot2->scales",
+   "gain": 19397,
+   "cum_loss": 52301
+  },
+  {
+   "edge": "ggplot2->tibble",
+   "gain": 17354,
+   "cum_loss": 69655
+  },
+  {
+   "edge": "ggplot2->mgcv",
+   "gain": 9042,
+   "cum_loss": 78697
+  },
+  {
+   "edge": "car->rio",
+   "gain": 7475,
+   "cum_loss": 86172
+  },
+  {
+   "edge": "car->pbkrtest",
+   "gain": 7152,
+   "cum_loss": 93324
+  },
+  {
+   "edge": "caret->recipes",
+   "gain": 4327,
+   "cum_loss": 97651
+  },
+  {
+   "edge": "ggplot2->isoband",
+   "gain": 4148,
+   "cum_loss": 101799
+  },
+  {
+   "edge": "Hmisc->htmlTable",
+   "gain": 4102,
+   "cum_loss": 105901
+  },
+  {
+   "edge": "pillar->utf8",
+   "gain": 4101,
+   "cum_loss": 110002
+  },
+  {
+   "edge": "httr->openssl",
+   "gain": 4023,
+   "cum_loss": 114025
+  },
+  {
+   "edge": "readr->vroom",
+   "gain": 3799,
+   "cum_loss": 117824
+  },
+  {
+   "edge": "shiny->bslib",
+   "gain": 3748,
+   "cum_loss": 121572
+  },
+  {
+   "edge": "ggplot2->withr",
+   "gain": 3006,
+   "cum_loss": 124578
+  },
+  {
+   "edge": "stringr->stringi",
+   "gain": 2987,
+   "cum_loss": 127565
+  },
+  {
+   "edge": "scales->munsell",
+   "gain": 2937,
+   "cum_loss": 130502
+  },
+  {
+   "edge": "pillar->cli",
+   "gain": 2828,
+   "cum_loss": 133330
+  },
+  {
+   "edge": "tibble->pkgconfig",
+   "gain": 2666,
+   "cum_loss": 135996
+  },
+  {
+   "edge": "fda->fds",
+   "gain": 2411,
+   "cum_loss": 138407
+  },
+  {
+   "edge": "pillar->crayon",
+   "gain": 2335,
+   "cum_loss": 140742
+  }
+ ],
+ "overlap_with_2026_greedy": [
+  "car->pbkrtest",
+  "caret->recipes",
+  "fda->fds",
+  "ggplot2->isoband",
+  "ggplot2->scales",
+  "pillar->utf8",
+  "readr->vroom",
+  "shiny->bslib",
+  "stringr->stringi",
+  "tibble->pkgconfig"
+ ]
+}

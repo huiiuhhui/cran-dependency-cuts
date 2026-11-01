@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# 可由 phase1_build.py 重新生成（21 MB）
+cran_required.graphml
+*.log

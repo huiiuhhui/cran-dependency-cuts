@@ -1,0 +1,1051 @@
+{
+  "snapshot_sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+  "scope": "Frozen CRAN induced declared-dependency graph; closure excludes self; no failure or causal claims.",
+  "required": {
+    "nodes": 25529,
+    "edges": 119772,
+    "dag": true,
+    "weak_components": 3055,
+    "largest_weak": 22426,
+    "isolates": 3019,
+    "zero_indegree": 19532,
+    "zero_outdegree": 4169,
+    "quantiles": {
+      "direct_dependencies": {
+        "0": 0,
+        "0.25": 1,
+        "0.5": 3,
+        "0.75": 7,
+        "0.9": 11,
+        "0.95": 15,
+        "0.99": 20,
+        "1": 49
+      },
+      "direct_dependents": {
+        "0": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "0.75": 0,
+        "0.9": 2,
+        "0.95": 6,
+        "0.99": 55,
+        "1": 5083
+      },
+      "dependency_closure": {
+        "0": 0,
+        "0.25": 2,
+        "0.5": 15,
+        "0.75": 39,
+        "0.9": 75,
+        "0.95": 99,
+        "0.99": 149,
+        "1": 258
+      },
+      "dependent_closure": {
+        "0": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "0.75": 0,
+        "0.9": 3,
+        "0.95": 13,
+        "0.99": 329,
+        "1": 13667
+      },
+      "depth": {
+        "0": 0,
+        "0.25": 1,
+        "0.5": 4,
+        "0.75": 7,
+        "0.9": 9,
+        "0.95": 10,
+        "0.99": 14,
+        "1": 16
+      }
+    },
+    "depth_counts": {
+      "0": 4169,
+      "1": 2619,
+      "2": 2084,
+      "3": 1808,
+      "4": 3027,
+      "5": 2076,
+      "6": 2474,
+      "7": 2628,
+      "8": 1816,
+      "9": 1262,
+      "10": 494,
+      "11": 162,
+      "12": 249,
+      "13": 228,
+      "14": 292,
+      "15": 132,
+      "16": 9
+    },
+    "longest_path": [
+      "radiant",
+      "radiant.multivariate",
+      "radiant.model",
+      "radiant.basics",
+      "radiant.data",
+      "car",
+      "pbkrtest",
+      "doBy",
+      "modelr",
+      "broom",
+      "tidyr",
+      "dplyr",
+      "tibble",
+      "pillar",
+      "vctrs",
+      "lifecycle",
+      "cli"
+    ],
+    "top_direct": [
+      {
+        "package": "dplyr",
+        "direct_dependencies": 11,
+        "direct_dependents": 5083,
+        "dependency_closure": 14,
+        "dependent_closure": 7092,
+        "depth": 5
+      },
+      {
+        "package": "ggplot2",
+        "direct_dependencies": 9,
+        "direct_dependents": 5005,
+        "dependency_closure": 16,
+        "dependent_closure": 6979,
+        "depth": 3
+      },
+      {
+        "package": "rlang",
+        "direct_dependencies": 0,
+        "direct_dependents": 4002,
+        "dependency_closure": 0,
+        "dependent_closure": 13667,
+        "depth": 0
+      },
+      {
+        "package": "Rcpp",
+        "direct_dependencies": 0,
+        "direct_dependents": 3425,
+        "dependency_closure": 0,
+        "dependent_closure": 11917,
+        "depth": 0
+      },
+      {
+        "package": "tibble",
+        "direct_dependencies": 7,
+        "direct_dependents": 2537,
+        "dependency_closure": 9,
+        "dependent_closure": 8333,
+        "depth": 4
+      },
+      {
+        "package": "tidyr",
+        "direct_dependencies": 12,
+        "direct_dependents": 2519,
+        "dependency_closure": 19,
+        "dependent_closure": 4885,
+        "depth": 6
+      },
+      {
+        "package": "stringr",
+        "direct_dependencies": 7,
+        "direct_dependents": 2275,
+        "dependency_closure": 7,
+        "dependent_closure": 6847,
+        "depth": 3
+      },
+      {
+        "package": "magrittr",
+        "direct_dependencies": 0,
+        "direct_dependents": 2270,
+        "dependency_closure": 0,
+        "dependent_closure": 11315,
+        "depth": 0
+      },
+      {
+        "package": "MASS",
+        "direct_dependencies": 0,
+        "direct_dependents": 2178,
+        "dependency_closure": 0,
+        "dependent_closure": 6088,
+        "depth": 0
+      },
+      {
+        "package": "purrr",
+        "direct_dependencies": 5,
+        "direct_dependents": 2142,
+        "dependency_closure": 6,
+        "dependent_closure": 5992,
+        "depth": 3
+      },
+      {
+        "package": "cli",
+        "direct_dependencies": 0,
+        "direct_dependents": 1815,
+        "dependency_closure": 0,
+        "dependent_closure": 13502,
+        "depth": 0
+      },
+      {
+        "package": "jsonlite",
+        "direct_dependencies": 0,
+        "direct_dependents": 1773,
+        "dependency_closure": 0,
+        "dependent_closure": 6716,
+        "depth": 0
+      },
+      {
+        "package": "data.table",
+        "direct_dependencies": 0,
+        "direct_dependents": 1679,
+        "dependency_closure": 0,
+        "dependent_closure": 3870,
+        "depth": 0
+      },
+      {
+        "package": "Matrix",
+        "direct_dependencies": 1,
+        "direct_dependents": 1633,
+        "dependency_closure": 1,
+        "dependent_closure": 7589,
+        "depth": 1
+      },
+      {
+        "package": "RcppArmadillo",
+        "direct_dependencies": 1,
+        "direct_dependents": 1376,
+        "dependency_closure": 1,
+        "dependent_closure": 4052,
+        "depth": 1
+      },
+      {
+        "package": "shiny",
+        "direct_dependencies": 20,
+        "direct_dependents": 1152,
+        "dependency_closure": 29,
+        "dependent_closure": 1529,
+        "depth": 4
+      },
+      {
+        "package": "scales",
+        "direct_dependencies": 9,
+        "direct_dependents": 1061,
+        "dependency_closure": 9,
+        "dependent_closure": 7348,
+        "depth": 2
+      },
+      {
+        "package": "httr",
+        "direct_dependencies": 5,
+        "direct_dependents": 1022,
+        "dependency_closure": 7,
+        "dependent_closure": 2305,
+        "depth": 3
+      },
+      {
+        "package": "glue",
+        "direct_dependencies": 0,
+        "direct_dependents": 989,
+        "dependency_closure": 0,
+        "dependent_closure": 12694,
+        "depth": 0
+      },
+      {
+        "package": "foreach",
+        "direct_dependencies": 2,
+        "direct_dependents": 932,
+        "dependency_closure": 2,
+        "dependent_closure": 2299,
+        "depth": 1
+      }
+    ],
+    "top_transitive": [
+      {
+        "package": "rlang",
+        "direct_dependencies": 0,
+        "direct_dependents": 4002,
+        "dependency_closure": 0,
+        "dependent_closure": 13667,
+        "depth": 0
+      },
+      {
+        "package": "cli",
+        "direct_dependencies": 0,
+        "direct_dependents": 1815,
+        "dependency_closure": 0,
+        "dependent_closure": 13502,
+        "depth": 0
+      },
+      {
+        "package": "lifecycle",
+        "direct_dependencies": 2,
+        "direct_dependents": 760,
+        "dependency_closure": 2,
+        "dependent_closure": 13009,
+        "depth": 1
+      },
+      {
+        "package": "glue",
+        "direct_dependencies": 0,
+        "direct_dependents": 989,
+        "dependency_closure": 0,
+        "dependent_closure": 12694,
+        "depth": 0
+      },
+      {
+        "package": "R6",
+        "direct_dependencies": 0,
+        "direct_dependents": 700,
+        "dependency_closure": 0,
+        "dependent_closure": 12315,
+        "depth": 0
+      },
+      {
+        "package": "vctrs",
+        "direct_dependencies": 4,
+        "direct_dependents": 380,
+        "dependency_closure": 4,
+        "dependent_closure": 12069,
+        "depth": 2
+      },
+      {
+        "package": "Rcpp",
+        "direct_dependencies": 0,
+        "direct_dependents": 3425,
+        "dependency_closure": 0,
+        "dependent_closure": 11917,
+        "depth": 0
+      },
+      {
+        "package": "magrittr",
+        "direct_dependencies": 0,
+        "direct_dependents": 2270,
+        "dependency_closure": 0,
+        "dependent_closure": 11315,
+        "depth": 0
+      },
+      {
+        "package": "withr",
+        "direct_dependencies": 0,
+        "direct_dependents": 399,
+        "dependency_closure": 0,
+        "dependent_closure": 11159,
+        "depth": 0
+      },
+      {
+        "package": "cpp11",
+        "direct_dependencies": 0,
+        "direct_dependents": 118,
+        "dependency_closure": 0,
+        "dependent_closure": 9943,
+        "depth": 0
+      },
+      {
+        "package": "lattice",
+        "direct_dependencies": 0,
+        "direct_dependents": 337,
+        "dependency_closure": 0,
+        "dependent_closure": 9500,
+        "depth": 0
+      },
+      {
+        "package": "pkgconfig",
+        "direct_dependencies": 0,
+        "direct_dependents": 8,
+        "dependency_closure": 0,
+        "dependent_closure": 9086,
+        "depth": 0
+      },
+      {
+        "package": "utf8",
+        "direct_dependencies": 0,
+        "direct_dependents": 14,
+        "dependency_closure": 0,
+        "dependent_closure": 8379,
+        "depth": 0
+      },
+      {
+        "package": "pillar",
+        "direct_dependencies": 6,
+        "direct_dependents": 110,
+        "dependency_closure": 6,
+        "dependent_closure": 8373,
+        "depth": 3
+      },
+      {
+        "package": "tibble",
+        "direct_dependencies": 7,
+        "direct_dependents": 2537,
+        "dependency_closure": 9,
+        "dependent_closure": 8333,
+        "depth": 4
+      },
+      {
+        "package": "generics",
+        "direct_dependencies": 0,
+        "direct_dependents": 265,
+        "dependency_closure": 0,
+        "dependent_closure": 8047,
+        "depth": 0
+      },
+      {
+        "package": "RColorBrewer",
+        "direct_dependencies": 0,
+        "direct_dependents": 467,
+        "dependency_closure": 0,
+        "dependent_closure": 7640,
+        "depth": 0
+      },
+      {
+        "package": "Matrix",
+        "direct_dependencies": 1,
+        "direct_dependents": 1633,
+        "dependency_closure": 1,
+        "dependent_closure": 7589,
+        "depth": 1
+      },
+      {
+        "package": "viridisLite",
+        "direct_dependencies": 0,
+        "direct_dependents": 85,
+        "dependency_closure": 0,
+        "dependent_closure": 7513,
+        "depth": 0
+      },
+      {
+        "package": "tidyselect",
+        "direct_dependencies": 6,
+        "direct_dependents": 655,
+        "dependency_closure": 6,
+        "dependent_closure": 7470,
+        "depth": 3
+      }
+    ],
+    "top10_direct_edge_share": 0.26246535083324984,
+    "traversal_checks": 61,
+    "reachability_pairs": 697982
+  },
+  "namespace": {
+    "nodes": 25529,
+    "edges": 116723,
+    "dag": true,
+    "weak_components": 3099,
+    "largest_weak": 22383,
+    "isolates": 3063,
+    "zero_indegree": 19565,
+    "zero_outdegree": 4215,
+    "quantiles": {
+      "direct_dependencies": {
+        "0": 0,
+        "0.25": 1,
+        "0.5": 3,
+        "0.75": 7,
+        "0.9": 11,
+        "0.95": 14,
+        "0.99": 20,
+        "1": 48
+      },
+      "direct_dependents": {
+        "0": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "0.75": 0,
+        "0.9": 2,
+        "0.95": 6,
+        "0.99": 54,
+        "1": 5083
+      },
+      "dependency_closure": {
+        "0": 0,
+        "0.25": 2,
+        "0.5": 15,
+        "0.75": 37,
+        "0.9": 73,
+        "0.95": 96,
+        "0.99": 143,
+        "1": 253
+      },
+      "dependent_closure": {
+        "0": 0,
+        "0.25": 0,
+        "0.5": 0,
+        "0.75": 0,
+        "0.9": 3,
+        "0.95": 12,
+        "0.99": 305,
+        "1": 13657
+      },
+      "depth": {
+        "0": 0,
+        "0.25": 1,
+        "0.5": 4,
+        "0.75": 7,
+        "0.9": 9,
+        "0.95": 10,
+        "0.99": 14,
+        "1": 16
+      }
+    },
+    "depth_counts": {
+      "0": 4215,
+      "1": 2972,
+      "2": 1907,
+      "3": 1658,
+      "4": 2978,
+      "5": 2074,
+      "6": 2457,
+      "7": 2625,
+      "8": 1815,
+      "9": 1262,
+      "10": 494,
+      "11": 162,
+      "12": 249,
+      "13": 228,
+      "14": 292,
+      "15": 132,
+      "16": 9
+    },
+    "longest_path": [
+      "radiant",
+      "radiant.multivariate",
+      "radiant.model",
+      "radiant.basics",
+      "radiant.data",
+      "car",
+      "pbkrtest",
+      "doBy",
+      "modelr",
+      "broom",
+      "tidyr",
+      "dplyr",
+      "tibble",
+      "pillar",
+      "vctrs",
+      "lifecycle",
+      "cli"
+    ],
+    "top_direct": [
+      {
+        "package": "dplyr",
+        "direct_dependencies": 11,
+        "direct_dependents": 5083,
+        "dependency_closure": 14,
+        "dependent_closure": 7092,
+        "depth": 5
+      },
+      {
+        "package": "ggplot2",
+        "direct_dependencies": 9,
+        "direct_dependents": 5005,
+        "dependency_closure": 15,
+        "dependent_closure": 6977,
+        "depth": 3
+      },
+      {
+        "package": "rlang",
+        "direct_dependencies": 0,
+        "direct_dependents": 4002,
+        "dependency_closure": 0,
+        "dependent_closure": 13657,
+        "depth": 0
+      },
+      {
+        "package": "Rcpp",
+        "direct_dependencies": 0,
+        "direct_dependents": 3326,
+        "dependency_closure": 0,
+        "dependent_closure": 11875,
+        "depth": 0
+      },
+      {
+        "package": "tibble",
+        "direct_dependencies": 7,
+        "direct_dependents": 2537,
+        "dependency_closure": 9,
+        "dependent_closure": 8333,
+        "depth": 4
+      },
+      {
+        "package": "tidyr",
+        "direct_dependencies": 11,
+        "direct_dependents": 2519,
+        "dependency_closure": 18,
+        "dependent_closure": 4885,
+        "depth": 6
+      },
+      {
+        "package": "stringr",
+        "direct_dependencies": 7,
+        "direct_dependents": 2275,
+        "dependency_closure": 7,
+        "dependent_closure": 6847,
+        "depth": 3
+      },
+      {
+        "package": "magrittr",
+        "direct_dependencies": 0,
+        "direct_dependents": 2270,
+        "dependency_closure": 0,
+        "dependent_closure": 11299,
+        "depth": 0
+      },
+      {
+        "package": "MASS",
+        "direct_dependencies": 0,
+        "direct_dependents": 2178,
+        "dependency_closure": 0,
+        "dependent_closure": 6088,
+        "depth": 0
+      },
+      {
+        "package": "purrr",
+        "direct_dependencies": 5,
+        "direct_dependents": 2142,
+        "dependency_closure": 6,
+        "dependent_closure": 5992,
+        "depth": 3
+      },
+      {
+        "package": "cli",
+        "direct_dependencies": 0,
+        "direct_dependents": 1813,
+        "dependency_closure": 0,
+        "dependent_closure": 13455,
+        "depth": 0
+      },
+      {
+        "package": "jsonlite",
+        "direct_dependencies": 0,
+        "direct_dependents": 1773,
+        "dependency_closure": 0,
+        "dependent_closure": 6682,
+        "depth": 0
+      },
+      {
+        "package": "data.table",
+        "direct_dependencies": 0,
+        "direct_dependents": 1679,
+        "dependency_closure": 0,
+        "dependent_closure": 3870,
+        "depth": 0
+      },
+      {
+        "package": "Matrix",
+        "direct_dependencies": 1,
+        "direct_dependents": 1632,
+        "dependency_closure": 1,
+        "dependent_closure": 7588,
+        "depth": 1
+      },
+      {
+        "package": "shiny",
+        "direct_dependencies": 20,
+        "direct_dependents": 1152,
+        "dependency_closure": 29,
+        "dependent_closure": 1529,
+        "depth": 4
+      },
+      {
+        "package": "scales",
+        "direct_dependencies": 9,
+        "direct_dependents": 1061,
+        "dependency_closure": 9,
+        "dependent_closure": 7347,
+        "depth": 2
+      },
+      {
+        "package": "httr",
+        "direct_dependencies": 5,
+        "direct_dependents": 1022,
+        "dependency_closure": 7,
+        "dependent_closure": 2305,
+        "depth": 3
+      },
+      {
+        "package": "glue",
+        "direct_dependencies": 0,
+        "direct_dependents": 989,
+        "dependency_closure": 0,
+        "dependent_closure": 12682,
+        "depth": 0
+      },
+      {
+        "package": "foreach",
+        "direct_dependencies": 2,
+        "direct_dependents": 932,
+        "dependency_closure": 2,
+        "dependent_closure": 2299,
+        "depth": 1
+      },
+      {
+        "package": "sf",
+        "direct_dependencies": 4,
+        "direct_dependents": 893,
+        "dependency_closure": 10,
+        "dependent_closure": 1182,
+        "depth": 3
+      }
+    ],
+    "top_transitive": [
+      {
+        "package": "rlang",
+        "direct_dependencies": 0,
+        "direct_dependents": 4002,
+        "dependency_closure": 0,
+        "dependent_closure": 13657,
+        "depth": 0
+      },
+      {
+        "package": "cli",
+        "direct_dependencies": 0,
+        "direct_dependents": 1813,
+        "dependency_closure": 0,
+        "dependent_closure": 13455,
+        "depth": 0
+      },
+      {
+        "package": "lifecycle",
+        "direct_dependencies": 2,
+        "direct_dependents": 760,
+        "dependency_closure": 2,
+        "dependent_closure": 12997,
+        "depth": 1
+      },
+      {
+        "package": "glue",
+        "direct_dependencies": 0,
+        "direct_dependents": 989,
+        "dependency_closure": 0,
+        "dependent_closure": 12682,
+        "depth": 0
+      },
+      {
+        "package": "R6",
+        "direct_dependencies": 0,
+        "direct_dependents": 700,
+        "dependency_closure": 0,
+        "dependent_closure": 12242,
+        "depth": 0
+      },
+      {
+        "package": "vctrs",
+        "direct_dependencies": 4,
+        "direct_dependents": 380,
+        "dependency_closure": 4,
+        "dependent_closure": 12064,
+        "depth": 2
+      },
+      {
+        "package": "Rcpp",
+        "direct_dependencies": 0,
+        "direct_dependents": 3326,
+        "dependency_closure": 0,
+        "dependent_closure": 11875,
+        "depth": 0
+      },
+      {
+        "package": "magrittr",
+        "direct_dependencies": 0,
+        "direct_dependents": 2270,
+        "dependency_closure": 0,
+        "dependent_closure": 11299,
+        "depth": 0
+      },
+      {
+        "package": "withr",
+        "direct_dependencies": 0,
+        "direct_dependents": 399,
+        "dependency_closure": 0,
+        "dependent_closure": 11145,
+        "depth": 0
+      },
+      {
+        "package": "lattice",
+        "direct_dependencies": 0,
+        "direct_dependents": 337,
+        "dependency_closure": 0,
+        "dependent_closure": 9499,
+        "depth": 0
+      },
+      {
+        "package": "pkgconfig",
+        "direct_dependencies": 0,
+        "direct_dependents": 8,
+        "dependency_closure": 0,
+        "dependent_closure": 9082,
+        "depth": 0
+      },
+      {
+        "package": "utf8",
+        "direct_dependencies": 0,
+        "direct_dependents": 14,
+        "dependency_closure": 0,
+        "dependent_closure": 8379,
+        "depth": 0
+      },
+      {
+        "package": "pillar",
+        "direct_dependencies": 6,
+        "direct_dependents": 110,
+        "dependency_closure": 6,
+        "dependent_closure": 8373,
+        "depth": 3
+      },
+      {
+        "package": "tibble",
+        "direct_dependencies": 7,
+        "direct_dependents": 2537,
+        "dependency_closure": 9,
+        "dependent_closure": 8333,
+        "depth": 4
+      },
+      {
+        "package": "generics",
+        "direct_dependencies": 0,
+        "direct_dependents": 265,
+        "dependency_closure": 0,
+        "dependent_closure": 8047,
+        "depth": 0
+      },
+      {
+        "package": "RColorBrewer",
+        "direct_dependencies": 0,
+        "direct_dependents": 467,
+        "dependency_closure": 0,
+        "dependent_closure": 7639,
+        "depth": 0
+      },
+      {
+        "package": "Matrix",
+        "direct_dependencies": 1,
+        "direct_dependents": 1632,
+        "dependency_closure": 1,
+        "dependent_closure": 7588,
+        "depth": 1
+      },
+      {
+        "package": "viridisLite",
+        "direct_dependencies": 0,
+        "direct_dependents": 85,
+        "dependency_closure": 0,
+        "dependent_closure": 7512,
+        "depth": 0
+      },
+      {
+        "package": "tidyselect",
+        "direct_dependencies": 6,
+        "direct_dependents": 655,
+        "dependency_closure": 6,
+        "dependent_closure": 7470,
+        "depth": 3
+      },
+      {
+        "package": "farver",
+        "direct_dependencies": 0,
+        "direct_dependents": 20,
+        "dependency_closure": 0,
+        "dependent_closure": 7363,
+        "depth": 0
+      }
+    ],
+    "top10_direct_edge_share": 0.26847322292949977,
+    "traversal_checks": 61,
+    "reachability_pairs": 672740
+  },
+  "boundary": {
+    "declarations": 28179,
+    "targets": 142,
+    "source_packages": 13990,
+    "top_targets": [
+      [
+        "stats",
+        8641
+      ],
+      [
+        "utils",
+        5166
+      ],
+      [
+        "methods",
+        4638
+      ],
+      [
+        "graphics",
+        3057
+      ],
+      [
+        "grDevices",
+        2158
+      ],
+      [
+        "parallel",
+        1589
+      ],
+      [
+        "tools",
+        733
+      ],
+      [
+        "grid",
+        730
+      ],
+      [
+        "splines",
+        278
+      ],
+      [
+        "tcltk",
+        115
+      ],
+      [
+        "stats4",
+        92
+      ],
+      [
+        "base",
+        67
+      ],
+      [
+        "datasets",
+        54
+      ],
+      [
+        "limma",
+        50
+      ],
+      [
+        "Biostrings",
+        47
+      ]
+    ],
+    "isolates_with_external_required": 1115
+  },
+  "comparison": {
+    "largest_closure_differences": [
+      {
+        "package": "cpp11",
+        "main": 9943,
+        "namespace": 5,
+        "difference": 9938
+      },
+      {
+        "package": "RcppArmadillo",
+        "main": 4052,
+        "namespace": 111,
+        "difference": 3941
+      },
+      {
+        "package": "RcppEigen",
+        "main": 3358,
+        "namespace": 26,
+        "difference": 3332
+      },
+      {
+        "package": "progress",
+        "main": 2375,
+        "namespace": 548,
+        "difference": 1827
+      },
+      {
+        "package": "prettyunits",
+        "main": 2537,
+        "namespace": 757,
+        "difference": 1780
+      },
+      {
+        "package": "BH",
+        "main": 1128,
+        "namespace": 4,
+        "difference": 1124
+      },
+      {
+        "package": "RcppProgress",
+        "main": 380,
+        "namespace": 42,
+        "difference": 338
+      },
+      {
+        "package": "crayon",
+        "main": 3097,
+        "namespace": 2806,
+        "difference": 291
+      },
+      {
+        "package": "hms",
+        "main": 2562,
+        "namespace": 2303,
+        "difference": 259
+      },
+      {
+        "package": "geometries",
+        "main": 142,
+        "namespace": 0,
+        "difference": 142
+      },
+      {
+        "package": "RcppThread",
+        "main": 127,
+        "namespace": 2,
+        "difference": 125
+      },
+      {
+        "package": "sitmo",
+        "main": 118,
+        "namespace": 0,
+        "difference": 118
+      },
+      {
+        "package": "rapidjsonr",
+        "main": 116,
+        "namespace": 0,
+        "difference": 116
+      },
+      {
+        "package": "sfheaders",
+        "main": 140,
+        "namespace": 44,
+        "difference": 96
+      },
+      {
+        "package": "jsonify",
+        "main": 110,
+        "namespace": 20,
+        "difference": 90
+      },
+      {
+        "package": "dqrng",
+        "main": 93,
+        "namespace": 11,
+        "difference": 82
+      },
+      {
+        "package": "R6",
+        "main": 12315,
+        "namespace": 12242,
+        "difference": 73
+      },
+      {
+        "package": "StanHeaders",
+        "main": 350,
+        "namespace": 287,
+        "difference": 63
+      },
+      {
+        "package": "RcppGSL",
+        "main": 63,
+        "namespace": 1,
+        "difference": 62
+      },
+      {
+        "package": "brio",
+        "main": 375,
+        "namespace": 320,
+        "difference": 55
+      }
+    ],
+    "changed_closures": 119
+  }
+}

@@ -1,0 +1,1176 @@
+{
+  "snapshot_sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+  "scope": "Target-specific ancestor coverage, not whole-network loss or real failure.",
+  "paired_edges": [
+    {
+      "source": "CMF",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "EGM",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": [
+        "EGM",
+        "ggplot2",
+        "isoband",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "ProTrackR2",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "RMariaDB",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 7,
+      "alternate_path_after_deletion": [
+        "RMariaDB",
+        "lubridate",
+        "timechange",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "RPostgres",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 36,
+      "alternate_path_after_deletion": [
+        "RPostgres",
+        "lubridate",
+        "timechange",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "RSQLite",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 53,
+      "reduced_graph_restoration_gain": 191,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "RcppAlgos",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 4,
+      "reduced_graph_restoration_gain": 19,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "RcppBigIntAlgos",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "SpatialKDE",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "Uno",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "adfExplorer",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "ambient",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "area",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "arrow",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 34,
+      "reduced_graph_restoration_gain": 111,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "astronomyengine",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "bases",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "bignum",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "bigrquery",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 4,
+      "alternate_path_after_deletion": [
+        "bigrquery",
+        "clock",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "binpackr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "blosc",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 3,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "boostmath",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "carbondate",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "cdtr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "censo2022arg",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "censo2022arg",
+        "haven",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "cheapr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "clock",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 380,
+      "alternate_path_after_deletion": [
+        "clock",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "controlledburn",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "cpp11bigwig",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "cppdoubles",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "cusna",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "data.sketches",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "datey",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "densityClust",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "densityClust",
+        "ggplot2",
+        "isoband",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "epiworldR",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "ernest",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "ernest",
+        "ggplot2",
+        "isoband",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "fastMatMR",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "fastplyr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": [
+        "fastplyr",
+        "cheapr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "fiber",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "geographiclib",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "ggforce",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 206,
+      "alternate_path_after_deletion": [
+        "ggforce",
+        "systemfonts",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "ggraph",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 93,
+      "alternate_path_after_deletion": [
+        "ggraph",
+        "igraph",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "gtfstools",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 3,
+      "reduced_graph_restoration_gain": 4,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "haven",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 663,
+      "alternate_path_after_deletion": [
+        "haven",
+        "readr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "heumilkr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "heumilkr",
+        "ggplot2",
+        "isoband",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "httpgd",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "httpgd",
+        "unigd",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "igraph",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 493,
+      "reduced_graph_restoration_gain": 1429,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "interprocess",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "isoband",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2807,
+      "reduced_graph_restoration_gain": 6988,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "jinjar",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 6,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "literanger",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "lobstr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 11,
+      "reduced_graph_restoration_gain": 40,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "lstar",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "lzstring",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "marquee",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "marquee",
+        "systemfonts",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "mdbx",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "measles",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "measles",
+        "epiworldR",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "mfrmr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "mfrmr",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "mice",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 172,
+      "alternate_path_after_deletion": [
+        "mice",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "minty",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 26,
+      "alternate_path_after_deletion": [
+        "minty",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "mixtime",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 14,
+      "alternate_path_after_deletion": [
+        "mixtime",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "onnxr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 3,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "openfhe.R",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 3,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "opensimplex2",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "particles",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "particles",
+        "tidygraph",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "phutil",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "pkgstats",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": [
+        "pkgstats",
+        "readr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "poputils",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "pslr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 4,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "qualpalr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "rar",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "rar",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "readNSx",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 3,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "readODS",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 25,
+      "alternate_path_after_deletion": [
+        "readODS",
+        "minty",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "readr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1644,
+      "alternate_path_after_deletion": [
+        "readr",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "readtextgrid",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "readtextgrid",
+        "readr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "readxl",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 84,
+      "reduced_graph_restoration_gain": 702,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "redatamx",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "rjsoncons",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "robotstxtr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "robotstxtr",
+        "rurl",
+        "pslr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "roxygen2",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 27,
+      "reduced_graph_restoration_gain": 145,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "rrstools",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "seine",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "seine",
+        "cpp11armadillo",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "shide",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "shide",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "shinytest2",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "shinytest2",
+        "chromote",
+        "websocket",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "sparsediff",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "spatialsample",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 5,
+      "alternate_path_after_deletion": [
+        "spatialsample",
+        "ggplot2",
+        "isoband",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "stochtree",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "supercells",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "svglite",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 171,
+      "alternate_path_after_deletion": [
+        "svglite",
+        "systemfonts",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "systemfonts",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 8,
+      "reduced_graph_restoration_gain": 767,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "tardis",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "tardis",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "teems",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "textshaping",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 491,
+      "alternate_path_after_deletion": [
+        "textshaping",
+        "systemfonts",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "textures",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "tidygraph",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 124,
+      "alternate_path_after_deletion": [
+        "tidygraph",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "tidyr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 602,
+      "reduced_graph_restoration_gain": 4884,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "timechange",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 242,
+      "reduced_graph_restoration_gain": 1625,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "timeplyr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "timeplyr",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "timesift",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "tipitaka",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "transformr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 25,
+      "alternate_path_after_deletion": [
+        "transformr",
+        "tweenr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "triptych",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": [
+        "triptych",
+        "tidyr",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "tweenr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 230,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "twosamples",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 3,
+      "reduced_graph_restoration_gain": 14,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "typedjson",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "tzdb",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 2015,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "unigd",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": [
+        "unigd",
+        "systemfonts",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "valr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": [
+        "valr",
+        "cpp11bigwig",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "vapour",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 2,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "vdiffr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 7,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "vroom",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 1672,
+      "alternate_path_after_deletion": [
+        "vroom",
+        "tzdb",
+        "cpp11"
+      ]
+    },
+    {
+      "source": "vrpr",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "websocket",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 16,
+      "reduced_graph_restoration_gain": 50,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "wkpool",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "wstats",
+      "target": "cpp11",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 1,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "forecast",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 746,
+      "reduced_graph_restoration_gain": 1062,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "survey",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 152,
+      "reduced_graph_restoration_gain": 239,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "Rfast",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 82,
+      "reduced_graph_restoration_gain": 192,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "ade4",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 138,
+      "reduced_graph_restoration_gain": 183,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "Rsolnp",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 53,
+      "reduced_graph_restoration_gain": 115,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "extraDistr",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 69,
+      "reduced_graph_restoration_gain": 115,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "graphlayouts",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 69,
+      "reduced_graph_restoration_gain": 97,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "splines2",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 18,
+      "reduced_graph_restoration_gain": 90,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "hypergeo",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 28,
+      "reduced_graph_restoration_gain": 62,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "rstpm2",
+      "target": "RcppArmadillo",
+      "full_graph_deletion_loss": 31,
+      "reduced_graph_restoration_gain": 55,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "lme4",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 963,
+      "reduced_graph_restoration_gain": 1426,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "glmnet",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 376,
+      "reduced_graph_restoration_gain": 788,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "RSpectra",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 169,
+      "reduced_graph_restoration_gain": 341,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "StanHeaders",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 1,
+      "reduced_graph_restoration_gain": 286,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "rstan",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 285,
+      "alternate_path_after_deletion": [
+        "rstan",
+        "StanHeaders",
+        "RcppEigen"
+      ]
+    },
+    {
+      "source": "ranger",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 101,
+      "reduced_graph_restoration_gain": 237,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "interp",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 111,
+      "reduced_graph_restoration_gain": 150,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "TMB",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 5,
+      "reduced_graph_restoration_gain": 118,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "SeuratObject",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 2,
+      "reduced_graph_restoration_gain": 53,
+      "alternate_path_after_deletion": null
+    },
+    {
+      "source": "Seurat",
+      "target": "RcppEigen",
+      "full_graph_deletion_loss": 0,
+      "reduced_graph_restoration_gain": 48,
+      "alternate_path_after_deletion": [
+        "Seurat",
+        "RSpectra",
+        "RcppEigen"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "sources": [
+        "isoband"
+      ],
+      "target": "cpp11",
+      "full_graph_group_deletion_loss": 2807,
+      "reduced_graph_group_restoration_gain": 6988
+    },
+    {
+      "sources": [
+        "tidyr"
+      ],
+      "target": "cpp11",
+      "full_graph_group_deletion_loss": 602,
+      "reduced_graph_group_restoration_gain": 4884
+    },
+    {
+      "sources": [
+        "isoband",
+        "tidyr"
+      ],
+      "target": "cpp11",
+      "full_graph_group_deletion_loss": 5032,
+      "reduced_graph_group_restoration_gain": 8338
+    },
+    {
+      "sources": [
+        "isoband",
+        "tidyr",
+        "tzdb",
+        "vroom",
+        "readr",
+        "timechange"
+      ],
+      "target": "cpp11",
+      "full_graph_group_deletion_loss": 6317,
+      "reduced_graph_group_restoration_gain": 9023
+    }
+  ],
+  "cpp11_summary": {
+    "tested": 114,
+    "zero_single_deletion_loss": 41,
+    "sum_single_deletion_losses": 4461,
+    "sum_single_restoration_gains": 25100
+  },
+  "checks": {
+    "original_edges_restored": true,
+    "original_graph_dag": true,
+    "reduced_graph_dag": true
+  }
+}

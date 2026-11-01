@@ -1,0 +1,147 @@
+{
+ "node_cost": 5,
+ "budget": 20,
+ "base": 697982,
+ "steps": [
+  {
+   "kind": "edge",
+   "what": "ggplot2->scales",
+   "gain": 17326,
+   "spent": 1,
+   "cum_pct": 2.48
+  },
+  {
+   "kind": "edge",
+   "what": "rmarkdown->bslib",
+   "gain": 13241,
+   "spent": 2,
+   "cum_pct": 4.38
+  },
+  {
+   "kind": "edge",
+   "what": "car->pbkrtest",
+   "gain": 13090,
+   "spent": 3,
+   "cum_pct": 6.25
+  },
+  {
+   "kind": "edge",
+   "what": "ggplot2->isoband",
+   "gain": 9635,
+   "spent": 4,
+   "cum_pct": 7.64
+  },
+  {
+   "kind": "edge",
+   "what": "pillar->utf8",
+   "gain": 8194,
+   "spent": 5,
+   "cum_pct": 8.81
+  },
+  {
+   "kind": "edge",
+   "what": "caret->recipes",
+   "gain": 8065,
+   "spent": 6,
+   "cum_pct": 9.96
+  },
+  {
+   "kind": "edge",
+   "what": "readr->vroom",
+   "gain": 6951,
+   "spent": 7,
+   "cum_pct": 10.96
+  },
+  {
+   "kind": "edge",
+   "what": "shiny->bslib",
+   "gain": 6034,
+   "spent": 8,
+   "cum_pct": 11.82
+  },
+  {
+   "kind": "edge",
+   "what": "openssl->askpass",
+   "gain": 5719,
+   "spent": 9,
+   "cum_pct": 12.64
+  },
+  {
+   "kind": "edge",
+   "what": "ggplot2->S7",
+   "gain": 5671,
+   "spent": 10,
+   "cum_pct": 13.46
+  },
+  {
+   "kind": "edge",
+   "what": "ggpubr->rstatix",
+   "gain": 5431,
+   "spent": 11,
+   "cum_pct": 14.23
+  },
+  {
+   "kind": "edge",
+   "what": "htmlwidgets->rmarkdown",
+   "gain": 5388,
+   "spent": 12,
+   "cum_pct": 15.01
+  },
+  {
+   "kind": "edge",
+   "what": "stringr->stringi",
+   "gain": 5353,
+   "spent": 13,
+   "cum_pct": 15.77
+  },
+  {
+   "kind": "edge",
+   "what": "sf->classInt",
+   "gain": 5105,
+   "spent": 14,
+   "cum_pct": 16.51
+  },
+  {
+   "kind": "edge",
+   "what": "tibble->pkgconfig",
+   "gain": 5066,
+   "spent": 15,
+   "cum_pct": 17.23
+  },
+  {
+   "kind": "edge",
+   "what": "htmlwidgets->knitr",
+   "gain": 4945,
+   "spent": 16,
+   "cum_pct": 17.94
+  },
+  {
+   "kind": "edge",
+   "what": "dplyr->generics",
+   "gain": 4378,
+   "spent": 17,
+   "cum_pct": 18.57
+  },
+  {
+   "kind": "edge",
+   "what": "ggplot2->gtable",
+   "gain": 4029,
+   "spent": 18,
+   "cum_pct": 19.14
+  },
+  {
+   "kind": "edge",
+   "what": "scales->labeling",
+   "gain": 3797,
+   "spent": 19,
+   "cum_pct": 19.69
+  },
+  {
+   "kind": "edge",
+   "what": "fda->fds",
+   "gain": 3240,
+   "spent": 20,
+   "cum_pct": 20.15
+  }
+ ]
+}

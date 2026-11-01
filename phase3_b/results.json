@@ -1,0 +1,2837 @@
+{
+  "seed": 20261027,
+  "repeats": 100,
+  "networkx_version": "3.5",
+  "snapshot_sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+  "definition": "Remove package pairs present only through LinkingTo; pairs also in Depends/Imports remain. Closures exclude self.",
+  "actual": {
+    "lost_pairs": 25242,
+    "changed_targets": 119,
+    "max_target_loss": 9938,
+    "top3_loss": 17211,
+    "cpp11_loss": 9938,
+    "deleted_edges": 3049,
+    "direct_pairs_lost": 2764,
+    "indirect_only_pairs_lost": 22478,
+    "changed_source_packages": 12271,
+    "target_count_with_removed_inedge": 78
+  },
+  "top_losses": [
+    {
+      "package": "cpp11",
+      "closure_before": 9943,
+      "closure_after": 5,
+      "lost_pairs": 9938,
+      "removed_inedges": 114,
+      "lost_direct_pairs": 114
+    },
+    {
+      "package": "RcppArmadillo",
+      "closure_before": 4052,
+      "closure_after": 111,
+      "lost_pairs": 3941,
+      "removed_inedges": 1325,
+      "lost_direct_pairs": 1313
+    },
+    {
+      "package": "RcppEigen",
+      "closure_before": 3358,
+      "closure_after": 26,
+      "lost_pairs": 3332,
+      "removed_inedges": 557,
+      "lost_direct_pairs": 556
+    },
+    {
+      "package": "progress",
+      "closure_before": 2375,
+      "closure_after": 548,
+      "lost_pairs": 1827,
+      "removed_inedges": 8,
+      "lost_direct_pairs": 8
+    },
+    {
+      "package": "prettyunits",
+      "closure_before": 2537,
+      "closure_after": 757,
+      "lost_pairs": 1780,
+      "removed_inedges": 0,
+      "lost_direct_pairs": 0
+    },
+    {
+      "package": "BH",
+      "closure_before": 1128,
+      "closure_after": 4,
+      "lost_pairs": 1124,
+      "removed_inedges": 373,
+      "lost_direct_pairs": 373
+    },
+    {
+      "package": "RcppProgress",
+      "closure_before": 380,
+      "closure_after": 42,
+      "lost_pairs": 338,
+      "removed_inedges": 80,
+      "lost_direct_pairs": 79
+    },
+    {
+      "package": "crayon",
+      "closure_before": 3097,
+      "closure_after": 2806,
+      "lost_pairs": 291,
+      "removed_inedges": 0,
+      "lost_direct_pairs": 0
+    },
+    {
+      "package": "hms",
+      "closure_before": 2562,
+      "closure_after": 2303,
+      "lost_pairs": 259,
+      "removed_inedges": 0,
+      "lost_direct_pairs": 0
+    },
+    {
+      "package": "geometries",
+      "closure_before": 142,
+      "closure_after": 0,
+      "lost_pairs": 142,
+      "removed_inedges": 5,
+      "lost_direct_pairs": 5
+    },
+    {
+      "package": "RcppThread",
+      "closure_before": 127,
+      "closure_after": 2,
+      "lost_pairs": 125,
+      "removed_inedges": 43,
+      "lost_direct_pairs": 43
+    },
+    {
+      "package": "sitmo",
+      "closure_before": 118,
+      "closure_after": 0,
+      "lost_pairs": 118,
+      "removed_inedges": 7,
+      "lost_direct_pairs": 7
+    },
+    {
+      "package": "rapidjsonr",
+      "closure_before": 116,
+      "closure_after": 0,
+      "lost_pairs": 116,
+      "removed_inedges": 6,
+      "lost_direct_pairs": 6
+    },
+    {
+      "package": "sfheaders",
+      "closure_before": 140,
+      "closure_after": 44,
+      "lost_pairs": 96,
+      "removed_inedges": 2,
+      "lost_direct_pairs": 2
+    },
+    {
+      "package": "jsonify",
+      "closure_before": 110,
+      "closure_after": 20,
+      "lost_pairs": 90,
+      "removed_inedges": 2,
+      "lost_direct_pairs": 2
+    }
+  ],
+  "mechanisms": [
+    {
+      "target": "cpp11",
+      "removed_inedges": 114,
+      "top_individual_restorations": [
+        {
+          "source": "isoband",
+          "new_target_dependents": 6988
+        },
+        {
+          "source": "tidyr",
+          "new_target_dependents": 4884
+        },
+        {
+          "source": "tzdb",
+          "new_target_dependents": 2015
+        },
+        {
+          "source": "vroom",
+          "new_target_dependents": 1672
+        },
+        {
+          "source": "readr",
+          "new_target_dependents": 1644
+        },
+        {
+          "source": "timechange",
+          "new_target_dependents": 1625
+        },
+        {
+          "source": "igraph",
+          "new_target_dependents": 1429
+        },
+        {
+          "source": "systemfonts",
+          "new_target_dependents": 767
+        },
+        {
+          "source": "readxl",
+          "new_target_dependents": 702
+        },
+        {
+          "source": "haven",
+          "new_target_dependents": 663
+        }
+      ],
+      "target_closure_if_only_its_deleted_inedges_restored": 9942,
+      "sum_individual_restoration_gains": 25100,
+      "union_restoration_gain": 9937
+    },
+    {
+      "target": "RcppArmadillo",
+      "removed_inedges": 1325,
+      "top_individual_restorations": [
+        {
+          "source": "forecast",
+          "new_target_dependents": 1062
+        },
+        {
+          "source": "survey",
+          "new_target_dependents": 239
+        },
+        {
+          "source": "Rfast",
+          "new_target_dependents": 192
+        },
+        {
+          "source": "ade4",
+          "new_target_dependents": 183
+        },
+        {
+          "source": "Rsolnp",
+          "new_target_dependents": 115
+        },
+        {
+          "source": "extraDistr",
+          "new_target_dependents": 115
+        },
+        {
+          "source": "graphlayouts",
+          "new_target_dependents": 97
+        },
+        {
+          "source": "splines2",
+          "new_target_dependents": 90
+        },
+        {
+          "source": "hypergeo",
+          "new_target_dependents": 62
+        },
+        {
+          "source": "rstpm2",
+          "new_target_dependents": 55
+        }
+      ],
+      "target_closure_if_only_its_deleted_inedges_restored": 4051,
+      "sum_individual_restoration_gains": 5464,
+      "union_restoration_gain": 3940
+    },
+    {
+      "target": "RcppEigen",
+      "removed_inedges": 557,
+      "top_individual_restorations": [
+        {
+          "source": "lme4",
+          "new_target_dependents": 1426
+        },
+        {
+          "source": "glmnet",
+          "new_target_dependents": 788
+        },
+        {
+          "source": "RSpectra",
+          "new_target_dependents": 341
+        },
+        {
+          "source": "StanHeaders",
+          "new_target_dependents": 286
+        },
+        {
+          "source": "rstan",
+          "new_target_dependents": 285
+        },
+        {
+          "source": "ranger",
+          "new_target_dependents": 237
+        },
+        {
+          "source": "interp",
+          "new_target_dependents": 150
+        },
+        {
+          "source": "TMB",
+          "new_target_dependents": 118
+        },
+        {
+          "source": "SeuratObject",
+          "new_target_dependents": 53
+        },
+        {
+          "source": "Seurat",
+          "new_target_dependents": 48
+        }
+      ],
+      "target_closure_if_only_its_deleted_inedges_restored": 3357,
+      "sum_individual_restoration_gains": 5071,
+      "union_restoration_gain": 3331
+    }
+  ],
+  "controls": {
+    "uniform": {
+      "summary": {
+        "lost_pairs": {
+          "min": 18816,
+          "median": 28146.5,
+          "max": 64645,
+          "mean": 30378.48,
+          "at_least_observed": 68
+        },
+        "changed_targets": {
+          "min": 1099,
+          "median": 1178.0,
+          "max": 1320,
+          "mean": 1177.98,
+          "at_least_observed": 100
+        },
+        "max_target_loss": {
+          "min": 284,
+          "median": 2166.0,
+          "max": 8364,
+          "mean": 2903.24,
+          "at_least_observed": 0
+        },
+        "top3_loss": {
+          "min": 727,
+          "median": 4939.5,
+          "max": 18922,
+          "mean": 5762.08,
+          "at_least_observed": 1
+        },
+        "cpp11_loss": {
+          "min": 111,
+          "median": 157.5,
+          "max": 3149,
+          "mean": 274.07,
+          "at_least_observed": 0
+        },
+        "overlap_actual_deleted": {
+          "min": 61,
+          "median": 77.0,
+          "max": 102,
+          "mean": 77.29,
+          "at_least_observed": null
+        }
+      },
+      "trials": [
+        {
+          "lost_pairs": 28215,
+          "changed_targets": 1174,
+          "max_target_loss": 2925,
+          "top3_loss": 6847,
+          "cpp11_loss": 2925,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 24051,
+          "changed_targets": 1165,
+          "max_target_loss": 860,
+          "top3_loss": 2396,
+          "cpp11_loss": 134,
+          "overlap_actual_deleted": 80
+        },
+        {
+          "lost_pairs": 40966,
+          "changed_targets": 1198,
+          "max_target_loss": 6569,
+          "top3_loss": 9386,
+          "cpp11_loss": 228,
+          "overlap_actual_deleted": 93
+        },
+        {
+          "lost_pairs": 19639,
+          "changed_targets": 1182,
+          "max_target_loss": 1209,
+          "top3_loss": 2183,
+          "cpp11_loss": 140,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 29026,
+          "changed_targets": 1196,
+          "max_target_loss": 2064,
+          "top3_loss": 4292,
+          "cpp11_loss": 177,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 22870,
+          "changed_targets": 1161,
+          "max_target_loss": 2208,
+          "top3_loss": 3738,
+          "cpp11_loss": 118,
+          "overlap_actual_deleted": 64
+        },
+        {
+          "lost_pairs": 48210,
+          "changed_targets": 1159,
+          "max_target_loss": 3463,
+          "top3_loss": 10260,
+          "cpp11_loss": 127,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 28817,
+          "changed_targets": 1192,
+          "max_target_loss": 1910,
+          "top3_loss": 3115,
+          "cpp11_loss": 147,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 26200,
+          "changed_targets": 1202,
+          "max_target_loss": 842,
+          "top3_loss": 2518,
+          "cpp11_loss": 220,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 24924,
+          "changed_targets": 1169,
+          "max_target_loss": 2878,
+          "top3_loss": 6959,
+          "cpp11_loss": 237,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 22942,
+          "changed_targets": 1200,
+          "max_target_loss": 1523,
+          "top3_loss": 3708,
+          "cpp11_loss": 140,
+          "overlap_actual_deleted": 63
+        },
+        {
+          "lost_pairs": 35011,
+          "changed_targets": 1211,
+          "max_target_loss": 1207,
+          "top3_loss": 3512,
+          "cpp11_loss": 137,
+          "overlap_actual_deleted": 94
+        },
+        {
+          "lost_pairs": 33265,
+          "changed_targets": 1192,
+          "max_target_loss": 673,
+          "top3_loss": 1983,
+          "cpp11_loss": 122,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 23977,
+          "changed_targets": 1172,
+          "max_target_loss": 1917,
+          "top3_loss": 3931,
+          "cpp11_loss": 151,
+          "overlap_actual_deleted": 80
+        },
+        {
+          "lost_pairs": 19703,
+          "changed_targets": 1152,
+          "max_target_loss": 1003,
+          "top3_loss": 2204,
+          "cpp11_loss": 220,
+          "overlap_actual_deleted": 99
+        },
+        {
+          "lost_pairs": 29094,
+          "changed_targets": 1177,
+          "max_target_loss": 5379,
+          "top3_loss": 8529,
+          "cpp11_loss": 159,
+          "overlap_actual_deleted": 91
+        },
+        {
+          "lost_pairs": 20295,
+          "changed_targets": 1159,
+          "max_target_loss": 1613,
+          "top3_loss": 3569,
+          "cpp11_loss": 393,
+          "overlap_actual_deleted": 83
+        },
+        {
+          "lost_pairs": 28342,
+          "changed_targets": 1223,
+          "max_target_loss": 2997,
+          "top3_loss": 4665,
+          "cpp11_loss": 135,
+          "overlap_actual_deleted": 78
+        },
+        {
+          "lost_pairs": 26564,
+          "changed_targets": 1173,
+          "max_target_loss": 1199,
+          "top3_loss": 2685,
+          "cpp11_loss": 137,
+          "overlap_actual_deleted": 89
+        },
+        {
+          "lost_pairs": 19814,
+          "changed_targets": 1119,
+          "max_target_loss": 516,
+          "top3_loss": 1475,
+          "cpp11_loss": 134,
+          "overlap_actual_deleted": 78
+        },
+        {
+          "lost_pairs": 20997,
+          "changed_targets": 1169,
+          "max_target_loss": 724,
+          "top3_loss": 2068,
+          "cpp11_loss": 140,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 33174,
+          "changed_targets": 1213,
+          "max_target_loss": 3070,
+          "top3_loss": 6096,
+          "cpp11_loss": 137,
+          "overlap_actual_deleted": 85
+        },
+        {
+          "lost_pairs": 29447,
+          "changed_targets": 1197,
+          "max_target_loss": 1803,
+          "top3_loss": 4748,
+          "cpp11_loss": 128,
+          "overlap_actual_deleted": 66
+        },
+        {
+          "lost_pairs": 34410,
+          "changed_targets": 1215,
+          "max_target_loss": 2068,
+          "top3_loss": 5091,
+          "cpp11_loss": 153,
+          "overlap_actual_deleted": 63
+        },
+        {
+          "lost_pairs": 22493,
+          "changed_targets": 1217,
+          "max_target_loss": 994,
+          "top3_loss": 2266,
+          "cpp11_loss": 165,
+          "overlap_actual_deleted": 77
+        },
+        {
+          "lost_pairs": 37795,
+          "changed_targets": 1213,
+          "max_target_loss": 2466,
+          "top3_loss": 6478,
+          "cpp11_loss": 128,
+          "overlap_actual_deleted": 61
+        },
+        {
+          "lost_pairs": 41154,
+          "changed_targets": 1211,
+          "max_target_loss": 3465,
+          "top3_loss": 10324,
+          "cpp11_loss": 178,
+          "overlap_actual_deleted": 75
+        },
+        {
+          "lost_pairs": 33267,
+          "changed_targets": 1173,
+          "max_target_loss": 3390,
+          "top3_loss": 6770,
+          "cpp11_loss": 161,
+          "overlap_actual_deleted": 84
+        },
+        {
+          "lost_pairs": 37250,
+          "changed_targets": 1158,
+          "max_target_loss": 3447,
+          "top3_loss": 10217,
+          "cpp11_loss": 128,
+          "overlap_actual_deleted": 70
+        },
+        {
+          "lost_pairs": 31715,
+          "changed_targets": 1223,
+          "max_target_loss": 2065,
+          "top3_loss": 5588,
+          "cpp11_loss": 413,
+          "overlap_actual_deleted": 67
+        },
+        {
+          "lost_pairs": 26642,
+          "changed_targets": 1196,
+          "max_target_loss": 6581,
+          "top3_loss": 7654,
+          "cpp11_loss": 160,
+          "overlap_actual_deleted": 75
+        },
+        {
+          "lost_pairs": 37095,
+          "changed_targets": 1249,
+          "max_target_loss": 1827,
+          "top3_loss": 4960,
+          "cpp11_loss": 246,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 37121,
+          "changed_targets": 1106,
+          "max_target_loss": 2996,
+          "top3_loss": 7033,
+          "cpp11_loss": 615,
+          "overlap_actual_deleted": 93
+        },
+        {
+          "lost_pairs": 23449,
+          "changed_targets": 1154,
+          "max_target_loss": 1404,
+          "top3_loss": 2137,
+          "cpp11_loss": 142,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 25021,
+          "changed_targets": 1147,
+          "max_target_loss": 3004,
+          "top3_loss": 5483,
+          "cpp11_loss": 781,
+          "overlap_actual_deleted": 89
+        },
+        {
+          "lost_pairs": 23139,
+          "changed_targets": 1178,
+          "max_target_loss": 1901,
+          "top3_loss": 5614,
+          "cpp11_loss": 124,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 30701,
+          "changed_targets": 1206,
+          "max_target_loss": 3249,
+          "top3_loss": 9037,
+          "cpp11_loss": 159,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 23394,
+          "changed_targets": 1121,
+          "max_target_loss": 3965,
+          "top3_loss": 5518,
+          "cpp11_loss": 176,
+          "overlap_actual_deleted": 63
+        },
+        {
+          "lost_pairs": 20609,
+          "changed_targets": 1198,
+          "max_target_loss": 1027,
+          "top3_loss": 2704,
+          "cpp11_loss": 169,
+          "overlap_actual_deleted": 93
+        },
+        {
+          "lost_pairs": 28959,
+          "changed_targets": 1194,
+          "max_target_loss": 5809,
+          "top3_loss": 9563,
+          "cpp11_loss": 134,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 50840,
+          "changed_targets": 1184,
+          "max_target_loss": 6923,
+          "top3_loss": 13071,
+          "cpp11_loss": 3149,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 31368,
+          "changed_targets": 1166,
+          "max_target_loss": 4127,
+          "top3_loss": 8127,
+          "cpp11_loss": 130,
+          "overlap_actual_deleted": 65
+        },
+        {
+          "lost_pairs": 23253,
+          "changed_targets": 1149,
+          "max_target_loss": 2023,
+          "top3_loss": 3708,
+          "cpp11_loss": 131,
+          "overlap_actual_deleted": 65
+        },
+        {
+          "lost_pairs": 25253,
+          "changed_targets": 1178,
+          "max_target_loss": 1640,
+          "top3_loss": 3981,
+          "cpp11_loss": 139,
+          "overlap_actual_deleted": 74
+        },
+        {
+          "lost_pairs": 30649,
+          "changed_targets": 1178,
+          "max_target_loss": 2074,
+          "top3_loss": 5509,
+          "cpp11_loss": 174,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 20069,
+          "changed_targets": 1170,
+          "max_target_loss": 786,
+          "top3_loss": 1606,
+          "cpp11_loss": 155,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 26324,
+          "changed_targets": 1193,
+          "max_target_loss": 832,
+          "top3_loss": 1993,
+          "cpp11_loss": 832,
+          "overlap_actual_deleted": 88
+        },
+        {
+          "lost_pairs": 37873,
+          "changed_targets": 1180,
+          "max_target_loss": 8362,
+          "top3_loss": 12416,
+          "cpp11_loss": 144,
+          "overlap_actual_deleted": 78
+        },
+        {
+          "lost_pairs": 22250,
+          "changed_targets": 1199,
+          "max_target_loss": 520,
+          "top3_loss": 1163,
+          "cpp11_loss": 269,
+          "overlap_actual_deleted": 75
+        },
+        {
+          "lost_pairs": 49902,
+          "changed_targets": 1148,
+          "max_target_loss": 5674,
+          "top3_loss": 9148,
+          "cpp11_loss": 362,
+          "overlap_actual_deleted": 77
+        },
+        {
+          "lost_pairs": 26696,
+          "changed_targets": 1124,
+          "max_target_loss": 1909,
+          "top3_loss": 5637,
+          "cpp11_loss": 196,
+          "overlap_actual_deleted": 78
+        },
+        {
+          "lost_pairs": 26279,
+          "changed_targets": 1124,
+          "max_target_loss": 2031,
+          "top3_loss": 3718,
+          "cpp11_loss": 112,
+          "overlap_actual_deleted": 80
+        },
+        {
+          "lost_pairs": 28078,
+          "changed_targets": 1211,
+          "max_target_loss": 3129,
+          "top3_loss": 4733,
+          "cpp11_loss": 242,
+          "overlap_actual_deleted": 86
+        },
+        {
+          "lost_pairs": 29470,
+          "changed_targets": 1204,
+          "max_target_loss": 2814,
+          "top3_loss": 6186,
+          "cpp11_loss": 212,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 39881,
+          "changed_targets": 1123,
+          "max_target_loss": 4485,
+          "top3_loss": 8699,
+          "cpp11_loss": 235,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 25665,
+          "changed_targets": 1182,
+          "max_target_loss": 1704,
+          "top3_loss": 3365,
+          "cpp11_loss": 187,
+          "overlap_actual_deleted": 82
+        },
+        {
+          "lost_pairs": 19501,
+          "changed_targets": 1242,
+          "max_target_loss": 545,
+          "top3_loss": 1289,
+          "cpp11_loss": 164,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 24762,
+          "changed_targets": 1214,
+          "max_target_loss": 2316,
+          "top3_loss": 4919,
+          "cpp11_loss": 627,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 22198,
+          "changed_targets": 1170,
+          "max_target_loss": 2427,
+          "top3_loss": 4023,
+          "cpp11_loss": 136,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 18951,
+          "changed_targets": 1233,
+          "max_target_loss": 464,
+          "top3_loss": 1060,
+          "cpp11_loss": 134,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 24341,
+          "changed_targets": 1215,
+          "max_target_loss": 4088,
+          "top3_loss": 5763,
+          "cpp11_loss": 151,
+          "overlap_actual_deleted": 91
+        },
+        {
+          "lost_pairs": 28529,
+          "changed_targets": 1226,
+          "max_target_loss": 5728,
+          "top3_loss": 7040,
+          "cpp11_loss": 139,
+          "overlap_actual_deleted": 82
+        },
+        {
+          "lost_pairs": 18816,
+          "changed_targets": 1156,
+          "max_target_loss": 284,
+          "top3_loss": 727,
+          "cpp11_loss": 150,
+          "overlap_actual_deleted": 80
+        },
+        {
+          "lost_pairs": 28572,
+          "changed_targets": 1121,
+          "max_target_loss": 1348,
+          "top3_loss": 3583,
+          "cpp11_loss": 238,
+          "overlap_actual_deleted": 84
+        },
+        {
+          "lost_pairs": 47917,
+          "changed_targets": 1161,
+          "max_target_loss": 3427,
+          "top3_loss": 10158,
+          "cpp11_loss": 273,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 29413,
+          "changed_targets": 1165,
+          "max_target_loss": 3284,
+          "top3_loss": 4755,
+          "cpp11_loss": 199,
+          "overlap_actual_deleted": 66
+        },
+        {
+          "lost_pairs": 38477,
+          "changed_targets": 1130,
+          "max_target_loss": 8364,
+          "top3_loss": 12378,
+          "cpp11_loss": 126,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 33682,
+          "changed_targets": 1150,
+          "max_target_loss": 2926,
+          "top3_loss": 6077,
+          "cpp11_loss": 762,
+          "overlap_actual_deleted": 67
+        },
+        {
+          "lost_pairs": 40337,
+          "changed_targets": 1186,
+          "max_target_loss": 907,
+          "top3_loss": 2573,
+          "cpp11_loss": 352,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 31965,
+          "changed_targets": 1259,
+          "max_target_loss": 5930,
+          "top3_loss": 10649,
+          "cpp11_loss": 151,
+          "overlap_actual_deleted": 82
+        },
+        {
+          "lost_pairs": 38612,
+          "changed_targets": 1141,
+          "max_target_loss": 2124,
+          "top3_loss": 6124,
+          "cpp11_loss": 133,
+          "overlap_actual_deleted": 82
+        },
+        {
+          "lost_pairs": 29922,
+          "changed_targets": 1210,
+          "max_target_loss": 3184,
+          "top3_loss": 6445,
+          "cpp11_loss": 664,
+          "overlap_actual_deleted": 85
+        },
+        {
+          "lost_pairs": 20495,
+          "changed_targets": 1127,
+          "max_target_loss": 1351,
+          "top3_loss": 3450,
+          "cpp11_loss": 174,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 26976,
+          "changed_targets": 1099,
+          "max_target_loss": 6737,
+          "top3_loss": 8217,
+          "cpp11_loss": 155,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 32049,
+          "changed_targets": 1180,
+          "max_target_loss": 1289,
+          "top3_loss": 2705,
+          "cpp11_loss": 152,
+          "overlap_actual_deleted": 75
+        },
+        {
+          "lost_pairs": 32339,
+          "changed_targets": 1218,
+          "max_target_loss": 6562,
+          "top3_loss": 9697,
+          "cpp11_loss": 136,
+          "overlap_actual_deleted": 87
+        },
+        {
+          "lost_pairs": 20249,
+          "changed_targets": 1219,
+          "max_target_loss": 1663,
+          "top3_loss": 3680,
+          "cpp11_loss": 130,
+          "overlap_actual_deleted": 69
+        },
+        {
+          "lost_pairs": 25212,
+          "changed_targets": 1210,
+          "max_target_loss": 2924,
+          "top3_loss": 5319,
+          "cpp11_loss": 128,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 43160,
+          "changed_targets": 1147,
+          "max_target_loss": 7316,
+          "top3_loss": 11099,
+          "cpp11_loss": 732,
+          "overlap_actual_deleted": 85
+        },
+        {
+          "lost_pairs": 22441,
+          "changed_targets": 1150,
+          "max_target_loss": 5386,
+          "top3_loss": 6661,
+          "cpp11_loss": 130,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 45632,
+          "changed_targets": 1197,
+          "max_target_loss": 3461,
+          "top3_loss": 10311,
+          "cpp11_loss": 146,
+          "overlap_actual_deleted": 68
+        },
+        {
+          "lost_pairs": 23920,
+          "changed_targets": 1158,
+          "max_target_loss": 1863,
+          "top3_loss": 3682,
+          "cpp11_loss": 156,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 26632,
+          "changed_targets": 1170,
+          "max_target_loss": 2024,
+          "top3_loss": 4429,
+          "cpp11_loss": 132,
+          "overlap_actual_deleted": 102
+        },
+        {
+          "lost_pairs": 27940,
+          "changed_targets": 1181,
+          "max_target_loss": 672,
+          "top3_loss": 1783,
+          "cpp11_loss": 162,
+          "overlap_actual_deleted": 74
+        },
+        {
+          "lost_pairs": 20167,
+          "changed_targets": 1174,
+          "max_target_loss": 818,
+          "top3_loss": 1747,
+          "cpp11_loss": 152,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 51503,
+          "changed_targets": 1125,
+          "max_target_loss": 6479,
+          "top3_loss": 13847,
+          "cpp11_loss": 144,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 27022,
+          "changed_targets": 1206,
+          "max_target_loss": 1215,
+          "top3_loss": 2982,
+          "cpp11_loss": 203,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 51989,
+          "changed_targets": 1152,
+          "max_target_loss": 3448,
+          "top3_loss": 10215,
+          "cpp11_loss": 343,
+          "overlap_actual_deleted": 81
+        },
+        {
+          "lost_pairs": 26518,
+          "changed_targets": 1147,
+          "max_target_loss": 5488,
+          "top3_loss": 7712,
+          "cpp11_loss": 169,
+          "overlap_actual_deleted": 71
+        },
+        {
+          "lost_pairs": 64645,
+          "changed_targets": 1196,
+          "max_target_loss": 5611,
+          "top3_loss": 12535,
+          "cpp11_loss": 147,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 21688,
+          "changed_targets": 1248,
+          "max_target_loss": 1086,
+          "top3_loss": 2683,
+          "cpp11_loss": 664,
+          "overlap_actual_deleted": 73
+        },
+        {
+          "lost_pairs": 28369,
+          "changed_targets": 1130,
+          "max_target_loss": 1523,
+          "top3_loss": 3439,
+          "cpp11_loss": 160,
+          "overlap_actual_deleted": 77
+        },
+        {
+          "lost_pairs": 52165,
+          "changed_targets": 1193,
+          "max_target_loss": 7316,
+          "top3_loss": 18922,
+          "cpp11_loss": 134,
+          "overlap_actual_deleted": 70
+        },
+        {
+          "lost_pairs": 36071,
+          "changed_targets": 1158,
+          "max_target_loss": 1482,
+          "top3_loss": 3303,
+          "cpp11_loss": 174,
+          "overlap_actual_deleted": 76
+        },
+        {
+          "lost_pairs": 52654,
+          "changed_targets": 1107,
+          "max_target_loss": 3575,
+          "top3_loss": 10598,
+          "cpp11_loss": 362,
+          "overlap_actual_deleted": 78
+        },
+        {
+          "lost_pairs": 27278,
+          "changed_targets": 1320,
+          "max_target_loss": 3211,
+          "top3_loss": 8161,
+          "cpp11_loss": 160,
+          "overlap_actual_deleted": 80
+        },
+        {
+          "lost_pairs": 30766,
+          "changed_targets": 1105,
+          "max_target_loss": 1502,
+          "top3_loss": 4180,
+          "cpp11_loss": 160,
+          "overlap_actual_deleted": 79
+        },
+        {
+          "lost_pairs": 26715,
+          "changed_targets": 1185,
+          "max_target_loss": 3391,
+          "top3_loss": 4493,
+          "cpp11_loss": 111,
+          "overlap_actual_deleted": 90
+        },
+        {
+          "lost_pairs": 27676,
+          "changed_targets": 1120,
+          "max_target_loss": 7316,
+          "top3_loss": 9651,
+          "cpp11_loss": 168,
+          "overlap_actual_deleted": 83
+        },
+        {
+          "lost_pairs": 25975,
+          "changed_targets": 1170,
+          "max_target_loss": 1026,
+          "top3_loss": 2780,
+          "cpp11_loss": 137,
+          "overlap_actual_deleted": 88
+        }
+      ]
+    },
+    "source_matched": {
+      "summary": {
+        "lost_pairs": {
+          "min": 15724,
+          "median": 23079.0,
+          "max": 35078,
+          "mean": 23616.43,
+          "at_least_observed": 33
+        },
+        "changed_targets": {
+          "min": 800,
+          "median": 867.5,
+          "max": 960,
+          "mean": 865.08,
+          "at_least_observed": 100
+        },
+        "max_target_loss": {
+          "min": 638,
+          "median": 1601.5,
+          "max": 6892,
+          "mean": 2097.9,
+          "at_least_observed": 0
+        },
+        "top3_loss": {
+          "min": 1705,
+          "median": 4337.5,
+          "max": 9930,
+          "mean": 4587.27,
+          "at_least_observed": 0
+        },
+        "cpp11_loss": {
+          "min": 391,
+          "median": 616.0,
+          "max": 6892,
+          "mean": 1482.36,
+          "at_least_observed": 0
+        },
+        "overlap_actual_deleted": {
+          "min": 845,
+          "median": 903.0,
+          "max": 948,
+          "mean": 903.19,
+          "at_least_observed": null
+        }
+      },
+      "trials": [
+        {
+          "lost_pairs": 25743,
+          "changed_targets": 880,
+          "max_target_loss": 3476,
+          "top3_loss": 6093,
+          "cpp11_loss": 3476,
+          "overlap_actual_deleted": 881
+        },
+        {
+          "lost_pairs": 18757,
+          "changed_targets": 906,
+          "max_target_loss": 1281,
+          "top3_loss": 3294,
+          "cpp11_loss": 669,
+          "overlap_actual_deleted": 929
+        },
+        {
+          "lost_pairs": 28217,
+          "changed_targets": 843,
+          "max_target_loss": 1633,
+          "top3_loss": 4780,
+          "cpp11_loss": 479,
+          "overlap_actual_deleted": 912
+        },
+        {
+          "lost_pairs": 22237,
+          "changed_targets": 844,
+          "max_target_loss": 1433,
+          "top3_loss": 3722,
+          "cpp11_loss": 409,
+          "overlap_actual_deleted": 894
+        },
+        {
+          "lost_pairs": 21937,
+          "changed_targets": 839,
+          "max_target_loss": 1179,
+          "top3_loss": 3190,
+          "cpp11_loss": 940,
+          "overlap_actual_deleted": 923
+        },
+        {
+          "lost_pairs": 23368,
+          "changed_targets": 865,
+          "max_target_loss": 1595,
+          "top3_loss": 4193,
+          "cpp11_loss": 545,
+          "overlap_actual_deleted": 874
+        },
+        {
+          "lost_pairs": 24687,
+          "changed_targets": 876,
+          "max_target_loss": 1611,
+          "top3_loss": 4640,
+          "cpp11_loss": 423,
+          "overlap_actual_deleted": 891
+        },
+        {
+          "lost_pairs": 23019,
+          "changed_targets": 865,
+          "max_target_loss": 4152,
+          "top3_loss": 6610,
+          "cpp11_loss": 4152,
+          "overlap_actual_deleted": 917
+        },
+        {
+          "lost_pairs": 23200,
+          "changed_targets": 946,
+          "max_target_loss": 3348,
+          "top3_loss": 5381,
+          "cpp11_loss": 3348,
+          "overlap_actual_deleted": 930
+        },
+        {
+          "lost_pairs": 18884,
+          "changed_targets": 892,
+          "max_target_loss": 1589,
+          "top3_loss": 4094,
+          "cpp11_loss": 917,
+          "overlap_actual_deleted": 920
+        },
+        {
+          "lost_pairs": 27493,
+          "changed_targets": 850,
+          "max_target_loss": 1611,
+          "top3_loss": 4673,
+          "cpp11_loss": 444,
+          "overlap_actual_deleted": 888
+        },
+        {
+          "lost_pairs": 21119,
+          "changed_targets": 892,
+          "max_target_loss": 1621,
+          "top3_loss": 3846,
+          "cpp11_loss": 391,
+          "overlap_actual_deleted": 892
+        },
+        {
+          "lost_pairs": 23352,
+          "changed_targets": 813,
+          "max_target_loss": 1300,
+          "top3_loss": 3740,
+          "cpp11_loss": 425,
+          "overlap_actual_deleted": 884
+        },
+        {
+          "lost_pairs": 24023,
+          "changed_targets": 822,
+          "max_target_loss": 3397,
+          "top3_loss": 6394,
+          "cpp11_loss": 3397,
+          "overlap_actual_deleted": 927
+        },
+        {
+          "lost_pairs": 26890,
+          "changed_targets": 859,
+          "max_target_loss": 6892,
+          "top3_loss": 9739,
+          "cpp11_loss": 6892,
+          "overlap_actual_deleted": 916
+        },
+        {
+          "lost_pairs": 20635,
+          "changed_targets": 858,
+          "max_target_loss": 900,
+          "top3_loss": 2627,
+          "cpp11_loss": 447,
+          "overlap_actual_deleted": 904
+        },
+        {
+          "lost_pairs": 25921,
+          "changed_targets": 816,
+          "max_target_loss": 6063,
+          "top3_loss": 9378,
+          "cpp11_loss": 6063,
+          "overlap_actual_deleted": 907
+        },
+        {
+          "lost_pairs": 21689,
+          "changed_targets": 881,
+          "max_target_loss": 1331,
+          "top3_loss": 3162,
+          "cpp11_loss": 664,
+          "overlap_actual_deleted": 930
+        },
+        {
+          "lost_pairs": 26523,
+          "changed_targets": 875,
+          "max_target_loss": 1611,
+          "top3_loss": 4717,
+          "cpp11_loss": 1028,
+          "overlap_actual_deleted": 885
+        },
+        {
+          "lost_pairs": 23938,
+          "changed_targets": 835,
+          "max_target_loss": 1395,
+          "top3_loss": 3467,
+          "cpp11_loss": 1049,
+          "overlap_actual_deleted": 940
+        },
+        {
+          "lost_pairs": 19304,
+          "changed_targets": 829,
+          "max_target_loss": 1240,
+          "top3_loss": 2542,
+          "cpp11_loss": 1240,
+          "overlap_actual_deleted": 881
+        },
+        {
+          "lost_pairs": 20142,
+          "changed_targets": 880,
+          "max_target_loss": 1623,
+          "top3_loss": 3896,
+          "cpp11_loss": 451,
+          "overlap_actual_deleted": 872
+        },
+        {
+          "lost_pairs": 22748,
+          "changed_targets": 815,
+          "max_target_loss": 1568,
+          "top3_loss": 3733,
+          "cpp11_loss": 1133,
+          "overlap_actual_deleted": 887
+        },
+        {
+          "lost_pairs": 17880,
+          "changed_targets": 825,
+          "max_target_loss": 1269,
+          "top3_loss": 3028,
+          "cpp11_loss": 1269,
+          "overlap_actual_deleted": 885
+        },
+        {
+          "lost_pairs": 28217,
+          "changed_targets": 927,
+          "max_target_loss": 1556,
+          "top3_loss": 4399,
+          "cpp11_loss": 1231,
+          "overlap_actual_deleted": 906
+        },
+        {
+          "lost_pairs": 24613,
+          "changed_targets": 867,
+          "max_target_loss": 1536,
+          "top3_loss": 3838,
+          "cpp11_loss": 1169,
+          "overlap_actual_deleted": 888
+        },
+        {
+          "lost_pairs": 19128,
+          "changed_targets": 837,
+          "max_target_loss": 1339,
+          "top3_loss": 2858,
+          "cpp11_loss": 557,
+          "overlap_actual_deleted": 907
+        },
+        {
+          "lost_pairs": 25895,
+          "changed_targets": 856,
+          "max_target_loss": 3420,
+          "top3_loss": 5500,
+          "cpp11_loss": 3420,
+          "overlap_actual_deleted": 928
+        },
+        {
+          "lost_pairs": 19305,
+          "changed_targets": 810,
+          "max_target_loss": 1444,
+          "top3_loss": 3650,
+          "cpp11_loss": 615,
+          "overlap_actual_deleted": 917
+        },
+        {
+          "lost_pairs": 24401,
+          "changed_targets": 868,
+          "max_target_loss": 1507,
+          "top3_loss": 3708,
+          "cpp11_loss": 478,
+          "overlap_actual_deleted": 910
+        },
+        {
+          "lost_pairs": 31042,
+          "changed_targets": 901,
+          "max_target_loss": 1938,
+          "top3_loss": 5236,
+          "cpp11_loss": 470,
+          "overlap_actual_deleted": 903
+        },
+        {
+          "lost_pairs": 20323,
+          "changed_targets": 862,
+          "max_target_loss": 1098,
+          "top3_loss": 2612,
+          "cpp11_loss": 410,
+          "overlap_actual_deleted": 892
+        },
+        {
+          "lost_pairs": 25711,
+          "changed_targets": 888,
+          "max_target_loss": 1576,
+          "top3_loss": 4276,
+          "cpp11_loss": 411,
+          "overlap_actual_deleted": 882
+        },
+        {
+          "lost_pairs": 29558,
+          "changed_targets": 902,
+          "max_target_loss": 3260,
+          "top3_loss": 6680,
+          "cpp11_loss": 3260,
+          "overlap_actual_deleted": 845
+        },
+        {
+          "lost_pairs": 24353,
+          "changed_targets": 883,
+          "max_target_loss": 1588,
+          "top3_loss": 4703,
+          "cpp11_loss": 478,
+          "overlap_actual_deleted": 938
+        },
+        {
+          "lost_pairs": 28488,
+          "changed_targets": 901,
+          "max_target_loss": 3477,
+          "top3_loss": 6618,
+          "cpp11_loss": 3477,
+          "overlap_actual_deleted": 877
+        },
+        {
+          "lost_pairs": 25161,
+          "changed_targets": 868,
+          "max_target_loss": 1396,
+          "top3_loss": 3611,
+          "cpp11_loss": 498,
+          "overlap_actual_deleted": 876
+        },
+        {
+          "lost_pairs": 23713,
+          "changed_targets": 883,
+          "max_target_loss": 1577,
+          "top3_loss": 4129,
+          "cpp11_loss": 525,
+          "overlap_actual_deleted": 903
+        },
+        {
+          "lost_pairs": 26586,
+          "changed_targets": 814,
+          "max_target_loss": 1613,
+          "top3_loss": 4667,
+          "cpp11_loss": 525,
+          "overlap_actual_deleted": 932
+        },
+        {
+          "lost_pairs": 33966,
+          "changed_targets": 960,
+          "max_target_loss": 4010,
+          "top3_loss": 7089,
+          "cpp11_loss": 4010,
+          "overlap_actual_deleted": 900
+        },
+        {
+          "lost_pairs": 24340,
+          "changed_targets": 846,
+          "max_target_loss": 3262,
+          "top3_loss": 5491,
+          "cpp11_loss": 3262,
+          "overlap_actual_deleted": 880
+        },
+        {
+          "lost_pairs": 21503,
+          "changed_targets": 881,
+          "max_target_loss": 1869,
+          "top3_loss": 4786,
+          "cpp11_loss": 660,
+          "overlap_actual_deleted": 896
+        },
+        {
+          "lost_pairs": 22640,
+          "changed_targets": 877,
+          "max_target_loss": 1623,
+          "top3_loss": 3936,
+          "cpp11_loss": 455,
+          "overlap_actual_deleted": 898
+        },
+        {
+          "lost_pairs": 22368,
+          "changed_targets": 829,
+          "max_target_loss": 1562,
+          "top3_loss": 4263,
+          "cpp11_loss": 443,
+          "overlap_actual_deleted": 903
+        },
+        {
+          "lost_pairs": 19884,
+          "changed_targets": 880,
+          "max_target_loss": 1287,
+          "top3_loss": 3685,
+          "cpp11_loss": 422,
+          "overlap_actual_deleted": 913
+        },
+        {
+          "lost_pairs": 21950,
+          "changed_targets": 852,
+          "max_target_loss": 3263,
+          "top3_loss": 6892,
+          "cpp11_loss": 3263,
+          "overlap_actual_deleted": 898
+        },
+        {
+          "lost_pairs": 19574,
+          "changed_targets": 894,
+          "max_target_loss": 1156,
+          "top3_loss": 3062,
+          "cpp11_loss": 655,
+          "overlap_actual_deleted": 898
+        },
+        {
+          "lost_pairs": 26365,
+          "changed_targets": 870,
+          "max_target_loss": 1611,
+          "top3_loss": 4725,
+          "cpp11_loss": 519,
+          "overlap_actual_deleted": 909
+        },
+        {
+          "lost_pairs": 29424,
+          "changed_targets": 882,
+          "max_target_loss": 1769,
+          "top3_loss": 5113,
+          "cpp11_loss": 916,
+          "overlap_actual_deleted": 914
+        },
+        {
+          "lost_pairs": 26824,
+          "changed_targets": 914,
+          "max_target_loss": 3274,
+          "top3_loss": 6434,
+          "cpp11_loss": 3274,
+          "overlap_actual_deleted": 870
+        },
+        {
+          "lost_pairs": 22243,
+          "changed_targets": 862,
+          "max_target_loss": 1506,
+          "top3_loss": 3813,
+          "cpp11_loss": 503,
+          "overlap_actual_deleted": 891
+        },
+        {
+          "lost_pairs": 21616,
+          "changed_targets": 864,
+          "max_target_loss": 1752,
+          "top3_loss": 4832,
+          "cpp11_loss": 405,
+          "overlap_actual_deleted": 922
+        },
+        {
+          "lost_pairs": 22559,
+          "changed_targets": 840,
+          "max_target_loss": 3451,
+          "top3_loss": 5680,
+          "cpp11_loss": 3451,
+          "overlap_actual_deleted": 902
+        },
+        {
+          "lost_pairs": 16395,
+          "changed_targets": 873,
+          "max_target_loss": 1287,
+          "top3_loss": 2543,
+          "cpp11_loss": 521,
+          "overlap_actual_deleted": 913
+        },
+        {
+          "lost_pairs": 27121,
+          "changed_targets": 839,
+          "max_target_loss": 1396,
+          "top3_loss": 3627,
+          "cpp11_loss": 910,
+          "overlap_actual_deleted": 866
+        },
+        {
+          "lost_pairs": 17677,
+          "changed_targets": 809,
+          "max_target_loss": 1392,
+          "top3_loss": 3360,
+          "cpp11_loss": 545,
+          "overlap_actual_deleted": 890
+        },
+        {
+          "lost_pairs": 23591,
+          "changed_targets": 856,
+          "max_target_loss": 3364,
+          "top3_loss": 5899,
+          "cpp11_loss": 3364,
+          "overlap_actual_deleted": 892
+        },
+        {
+          "lost_pairs": 24273,
+          "changed_targets": 883,
+          "max_target_loss": 3308,
+          "top3_loss": 6299,
+          "cpp11_loss": 3308,
+          "overlap_actual_deleted": 870
+        },
+        {
+          "lost_pairs": 19336,
+          "changed_targets": 886,
+          "max_target_loss": 1036,
+          "top3_loss": 2878,
+          "cpp11_loss": 449,
+          "overlap_actual_deleted": 917
+        },
+        {
+          "lost_pairs": 15724,
+          "changed_targets": 881,
+          "max_target_loss": 638,
+          "top3_loss": 1705,
+          "cpp11_loss": 599,
+          "overlap_actual_deleted": 876
+        },
+        {
+          "lost_pairs": 19652,
+          "changed_targets": 822,
+          "max_target_loss": 1104,
+          "top3_loss": 2719,
+          "cpp11_loss": 555,
+          "overlap_actual_deleted": 892
+        },
+        {
+          "lost_pairs": 23139,
+          "changed_targets": 865,
+          "max_target_loss": 1833,
+          "top3_loss": 4957,
+          "cpp11_loss": 428,
+          "overlap_actual_deleted": 894
+        },
+        {
+          "lost_pairs": 34460,
+          "changed_targets": 880,
+          "max_target_loss": 1774,
+          "top3_loss": 5118,
+          "cpp11_loss": 441,
+          "overlap_actual_deleted": 881
+        },
+        {
+          "lost_pairs": 22966,
+          "changed_targets": 881,
+          "max_target_loss": 1507,
+          "top3_loss": 3510,
+          "cpp11_loss": 568,
+          "overlap_actual_deleted": 926
+        },
+        {
+          "lost_pairs": 20119,
+          "changed_targets": 828,
+          "max_target_loss": 1330,
+          "top3_loss": 3639,
+          "cpp11_loss": 425,
+          "overlap_actual_deleted": 916
+        },
+        {
+          "lost_pairs": 18935,
+          "changed_targets": 826,
+          "max_target_loss": 1507,
+          "top3_loss": 3967,
+          "cpp11_loss": 1162,
+          "overlap_actual_deleted": 948
+        },
+        {
+          "lost_pairs": 19325,
+          "changed_targets": 853,
+          "max_target_loss": 1023,
+          "top3_loss": 2614,
+          "cpp11_loss": 498,
+          "overlap_actual_deleted": 910
+        },
+        {
+          "lost_pairs": 26255,
+          "changed_targets": 899,
+          "max_target_loss": 1395,
+          "top3_loss": 3673,
+          "cpp11_loss": 503,
+          "overlap_actual_deleted": 891
+        },
+        {
+          "lost_pairs": 23283,
+          "changed_targets": 867,
+          "max_target_loss": 1287,
+          "top3_loss": 3453,
+          "cpp11_loss": 449,
+          "overlap_actual_deleted": 922
+        },
+        {
+          "lost_pairs": 26403,
+          "changed_targets": 848,
+          "max_target_loss": 6047,
+          "top3_loss": 8603,
+          "cpp11_loss": 6047,
+          "overlap_actual_deleted": 912
+        },
+        {
+          "lost_pairs": 18727,
+          "changed_targets": 895,
+          "max_target_loss": 1253,
+          "top3_loss": 3114,
+          "cpp11_loss": 564,
+          "overlap_actual_deleted": 871
+        },
+        {
+          "lost_pairs": 22328,
+          "changed_targets": 898,
+          "max_target_loss": 1481,
+          "top3_loss": 3494,
+          "cpp11_loss": 509,
+          "overlap_actual_deleted": 882
+        },
+        {
+          "lost_pairs": 29722,
+          "changed_targets": 900,
+          "max_target_loss": 1723,
+          "top3_loss": 5049,
+          "cpp11_loss": 525,
+          "overlap_actual_deleted": 905
+        },
+        {
+          "lost_pairs": 21848,
+          "changed_targets": 870,
+          "max_target_loss": 3352,
+          "top3_loss": 6126,
+          "cpp11_loss": 3352,
+          "overlap_actual_deleted": 933
+        },
+        {
+          "lost_pairs": 27040,
+          "changed_targets": 853,
+          "max_target_loss": 1612,
+          "top3_loss": 4748,
+          "cpp11_loss": 695,
+          "overlap_actual_deleted": 912
+        },
+        {
+          "lost_pairs": 24485,
+          "changed_targets": 882,
+          "max_target_loss": 1608,
+          "top3_loss": 4451,
+          "cpp11_loss": 416,
+          "overlap_actual_deleted": 879
+        },
+        {
+          "lost_pairs": 22718,
+          "changed_targets": 813,
+          "max_target_loss": 3300,
+          "top3_loss": 6160,
+          "cpp11_loss": 3300,
+          "overlap_actual_deleted": 918
+        },
+        {
+          "lost_pairs": 22175,
+          "changed_targets": 800,
+          "max_target_loss": 3278,
+          "top3_loss": 5257,
+          "cpp11_loss": 3278,
+          "overlap_actual_deleted": 875
+        },
+        {
+          "lost_pairs": 20981,
+          "changed_targets": 888,
+          "max_target_loss": 1510,
+          "top3_loss": 4141,
+          "cpp11_loss": 911,
+          "overlap_actual_deleted": 884
+        },
+        {
+          "lost_pairs": 28061,
+          "changed_targets": 887,
+          "max_target_loss": 3415,
+          "top3_loss": 6433,
+          "cpp11_loss": 3415,
+          "overlap_actual_deleted": 899
+        },
+        {
+          "lost_pairs": 35078,
+          "changed_targets": 823,
+          "max_target_loss": 6819,
+          "top3_loss": 9930,
+          "cpp11_loss": 6819,
+          "overlap_actual_deleted": 920
+        },
+        {
+          "lost_pairs": 21104,
+          "changed_targets": 803,
+          "max_target_loss": 1652,
+          "top3_loss": 3916,
+          "cpp11_loss": 423,
+          "overlap_actual_deleted": 918
+        },
+        {
+          "lost_pairs": 26430,
+          "changed_targets": 859,
+          "max_target_loss": 1573,
+          "top3_loss": 4490,
+          "cpp11_loss": 627,
+          "overlap_actual_deleted": 928
+        },
+        {
+          "lost_pairs": 31202,
+          "changed_targets": 878,
+          "max_target_loss": 3418,
+          "top3_loss": 6559,
+          "cpp11_loss": 3418,
+          "overlap_actual_deleted": 904
+        },
+        {
+          "lost_pairs": 22064,
+          "changed_targets": 852,
+          "max_target_loss": 1830,
+          "top3_loss": 4661,
+          "cpp11_loss": 488,
+          "overlap_actual_deleted": 887
+        },
+        {
+          "lost_pairs": 21020,
+          "changed_targets": 873,
+          "max_target_loss": 1508,
+          "top3_loss": 3604,
+          "cpp11_loss": 601,
+          "overlap_actual_deleted": 935
+        },
+        {
+          "lost_pairs": 16140,
+          "changed_targets": 839,
+          "max_target_loss": 1568,
+          "top3_loss": 3190,
+          "cpp11_loss": 418,
+          "overlap_actual_deleted": 887
+        },
+        {
+          "lost_pairs": 28431,
+          "changed_targets": 873,
+          "max_target_loss": 1611,
+          "top3_loss": 4646,
+          "cpp11_loss": 557,
+          "overlap_actual_deleted": 927
+        },
+        {
+          "lost_pairs": 26540,
+          "changed_targets": 891,
+          "max_target_loss": 1611,
+          "top3_loss": 4659,
+          "cpp11_loss": 617,
+          "overlap_actual_deleted": 891
+        },
+        {
+          "lost_pairs": 20650,
+          "changed_targets": 840,
+          "max_target_loss": 3389,
+          "top3_loss": 5265,
+          "cpp11_loss": 3389,
+          "overlap_actual_deleted": 921
+        },
+        {
+          "lost_pairs": 27107,
+          "changed_targets": 857,
+          "max_target_loss": 3517,
+          "top3_loss": 7119,
+          "cpp11_loss": 3517,
+          "overlap_actual_deleted": 930
+        },
+        {
+          "lost_pairs": 28002,
+          "changed_targets": 815,
+          "max_target_loss": 1611,
+          "top3_loss": 4643,
+          "cpp11_loss": 880,
+          "overlap_actual_deleted": 898
+        },
+        {
+          "lost_pairs": 19708,
+          "changed_targets": 889,
+          "max_target_loss": 1263,
+          "top3_loss": 3010,
+          "cpp11_loss": 1263,
+          "overlap_actual_deleted": 937
+        },
+        {
+          "lost_pairs": 22441,
+          "changed_targets": 851,
+          "max_target_loss": 1583,
+          "top3_loss": 4613,
+          "cpp11_loss": 979,
+          "overlap_actual_deleted": 909
+        },
+        {
+          "lost_pairs": 22167,
+          "changed_targets": 901,
+          "max_target_loss": 1333,
+          "top3_loss": 3377,
+          "cpp11_loss": 426,
+          "overlap_actual_deleted": 902
+        },
+        {
+          "lost_pairs": 26607,
+          "changed_targets": 929,
+          "max_target_loss": 1772,
+          "top3_loss": 5117,
+          "cpp11_loss": 480,
+          "overlap_actual_deleted": 913
+        },
+        {
+          "lost_pairs": 22535,
+          "changed_targets": 892,
+          "max_target_loss": 1333,
+          "top3_loss": 3632,
+          "cpp11_loss": 1174,
+          "overlap_actual_deleted": 901
+        },
+        {
+          "lost_pairs": 28732,
+          "changed_targets": 877,
+          "max_target_loss": 3397,
+          "top3_loss": 6030,
+          "cpp11_loss": 3397,
+          "overlap_actual_deleted": 923
+        },
+        {
+          "lost_pairs": 17930,
+          "changed_targets": 920,
+          "max_target_loss": 1104,
+          "top3_loss": 2608,
+          "cpp11_loss": 501,
+          "overlap_actual_deleted": 919
+        },
+        {
+          "lost_pairs": 17560,
+          "changed_targets": 840,
+          "max_target_loss": 1300,
+          "top3_loss": 2896,
+          "cpp11_loss": 512,
+          "overlap_actual_deleted": 928
+        }
+      ]
+    },
+    "target_matched": {
+      "summary": {
+        "lost_pairs": {
+          "min": 14019,
+          "median": 21246.5,
+          "max": 24741,
+          "mean": 20924.91,
+          "at_least_observed": 0
+        },
+        "changed_targets": {
+          "min": 107,
+          "median": 111.0,
+          "max": 121,
+          "mean": 112.86,
+          "at_least_observed": 19
+        },
+        "max_target_loss": {
+          "min": 3805,
+          "median": 9804.0,
+          "max": 9939,
+          "mean": 9197.06,
+          "at_least_observed": 7
+        },
+        "top3_loss": {
+          "min": 10041,
+          "median": 16840.0,
+          "max": 17242,
+          "mean": 16270.13,
+          "at_least_observed": 5
+        },
+        "cpp11_loss": {
+          "min": 2909,
+          "median": 9804.0,
+          "max": 9939,
+          "mean": 9178.16,
+          "at_least_observed": 7
+        },
+        "overlap_actual_deleted": {
+          "min": 2709,
+          "median": 2722.5,
+          "max": 2737,
+          "mean": 2722.64,
+          "at_least_observed": null
+        }
+      },
+      "trials": [
+        {
+          "lost_pairs": 20480,
+          "changed_targets": 108,
+          "max_target_loss": 9436,
+          "top3_loss": 16469,
+          "cpp11_loss": 9436,
+          "overlap_actual_deleted": 2709
+        },
+        {
+          "lost_pairs": 21979,
+          "changed_targets": 110,
+          "max_target_loss": 9937,
+          "top3_loss": 17061,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 22440,
+          "changed_targets": 119,
+          "max_target_loss": 9912,
+          "top3_loss": 17183,
+          "cpp11_loss": 9912,
+          "overlap_actual_deleted": 2730
+        },
+        {
+          "lost_pairs": 21353,
+          "changed_targets": 112,
+          "max_target_loss": 9937,
+          "top3_loss": 17022,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2721
+        },
+        {
+          "lost_pairs": 19149,
+          "changed_targets": 107,
+          "max_target_loss": 7923,
+          "top3_loss": 15096,
+          "cpp11_loss": 7923,
+          "overlap_actual_deleted": 2716
+        },
+        {
+          "lost_pairs": 22204,
+          "changed_targets": 110,
+          "max_target_loss": 9888,
+          "top3_loss": 17146,
+          "cpp11_loss": 9888,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 21416,
+          "changed_targets": 110,
+          "max_target_loss": 8234,
+          "top3_loss": 15468,
+          "cpp11_loss": 8234,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 20918,
+          "changed_targets": 111,
+          "max_target_loss": 9936,
+          "top3_loss": 16861,
+          "cpp11_loss": 9936,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 21205,
+          "changed_targets": 111,
+          "max_target_loss": 9896,
+          "top3_loss": 17116,
+          "cpp11_loss": 9896,
+          "overlap_actual_deleted": 2718
+        },
+        {
+          "lost_pairs": 22148,
+          "changed_targets": 112,
+          "max_target_loss": 9886,
+          "top3_loss": 17073,
+          "cpp11_loss": 9886,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 14019,
+          "changed_targets": 110,
+          "max_target_loss": 3944,
+          "top3_loss": 10206,
+          "cpp11_loss": 2950,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 20939,
+          "changed_targets": 110,
+          "max_target_loss": 9925,
+          "top3_loss": 17170,
+          "cpp11_loss": 9925,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 22292,
+          "changed_targets": 120,
+          "max_target_loss": 9926,
+          "top3_loss": 17193,
+          "cpp11_loss": 9926,
+          "overlap_actual_deleted": 2727
+        },
+        {
+          "lost_pairs": 20929,
+          "changed_targets": 108,
+          "max_target_loss": 9939,
+          "top3_loss": 17110,
+          "cpp11_loss": 9939,
+          "overlap_actual_deleted": 2726
+        },
+        {
+          "lost_pairs": 21327,
+          "changed_targets": 107,
+          "max_target_loss": 9707,
+          "top3_loss": 16809,
+          "cpp11_loss": 9707,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 21215,
+          "changed_targets": 113,
+          "max_target_loss": 8285,
+          "top3_loss": 15457,
+          "cpp11_loss": 8285,
+          "overlap_actual_deleted": 2730
+        },
+        {
+          "lost_pairs": 22580,
+          "changed_targets": 109,
+          "max_target_loss": 9933,
+          "top3_loss": 17156,
+          "cpp11_loss": 9933,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 22091,
+          "changed_targets": 109,
+          "max_target_loss": 9938,
+          "top3_loss": 17210,
+          "cpp11_loss": 9938,
+          "overlap_actual_deleted": 2715
+        },
+        {
+          "lost_pairs": 21519,
+          "changed_targets": 112,
+          "max_target_loss": 9936,
+          "top3_loss": 17197,
+          "cpp11_loss": 9936,
+          "overlap_actual_deleted": 2730
+        },
+        {
+          "lost_pairs": 21111,
+          "changed_targets": 111,
+          "max_target_loss": 9161,
+          "top3_loss": 16376,
+          "cpp11_loss": 9161,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 21466,
+          "changed_targets": 112,
+          "max_target_loss": 9915,
+          "top3_loss": 17180,
+          "cpp11_loss": 9915,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 21738,
+          "changed_targets": 108,
+          "max_target_loss": 9844,
+          "top3_loss": 17052,
+          "cpp11_loss": 9844,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 21727,
+          "changed_targets": 111,
+          "max_target_loss": 9735,
+          "top3_loss": 16973,
+          "cpp11_loss": 9735,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 22187,
+          "changed_targets": 108,
+          "max_target_loss": 9445,
+          "top3_loss": 16561,
+          "cpp11_loss": 9445,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 20615,
+          "changed_targets": 112,
+          "max_target_loss": 9413,
+          "top3_loss": 16350,
+          "cpp11_loss": 9413,
+          "overlap_actual_deleted": 2733
+        },
+        {
+          "lost_pairs": 21295,
+          "changed_targets": 116,
+          "max_target_loss": 9844,
+          "top3_loss": 17113,
+          "cpp11_loss": 9844,
+          "overlap_actual_deleted": 2727
+        },
+        {
+          "lost_pairs": 24741,
+          "changed_targets": 111,
+          "max_target_loss": 9938,
+          "top3_loss": 16594,
+          "cpp11_loss": 9938,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 20111,
+          "changed_targets": 112,
+          "max_target_loss": 9097,
+          "top3_loss": 16036,
+          "cpp11_loss": 9097,
+          "overlap_actual_deleted": 2729
+        },
+        {
+          "lost_pairs": 19746,
+          "changed_targets": 108,
+          "max_target_loss": 8000,
+          "top3_loss": 15198,
+          "cpp11_loss": 8000,
+          "overlap_actual_deleted": 2713
+        },
+        {
+          "lost_pairs": 21703,
+          "changed_targets": 110,
+          "max_target_loss": 9937,
+          "top3_loss": 17229,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2715
+        },
+        {
+          "lost_pairs": 20902,
+          "changed_targets": 117,
+          "max_target_loss": 9934,
+          "top3_loss": 17034,
+          "cpp11_loss": 9934,
+          "overlap_actual_deleted": 2728
+        },
+        {
+          "lost_pairs": 21751,
+          "changed_targets": 110,
+          "max_target_loss": 9813,
+          "top3_loss": 16983,
+          "cpp11_loss": 9813,
+          "overlap_actual_deleted": 2716
+        },
+        {
+          "lost_pairs": 21806,
+          "changed_targets": 118,
+          "max_target_loss": 9928,
+          "top3_loss": 17144,
+          "cpp11_loss": 9928,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 22011,
+          "changed_targets": 109,
+          "max_target_loss": 9818,
+          "top3_loss": 17082,
+          "cpp11_loss": 9818,
+          "overlap_actual_deleted": 2726
+        },
+        {
+          "lost_pairs": 22117,
+          "changed_targets": 118,
+          "max_target_loss": 9928,
+          "top3_loss": 17102,
+          "cpp11_loss": 9928,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 20690,
+          "changed_targets": 119,
+          "max_target_loss": 9274,
+          "top3_loss": 16140,
+          "cpp11_loss": 9274,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 21998,
+          "changed_targets": 110,
+          "max_target_loss": 9795,
+          "top3_loss": 17054,
+          "cpp11_loss": 9795,
+          "overlap_actual_deleted": 2730
+        },
+        {
+          "lost_pairs": 20887,
+          "changed_targets": 111,
+          "max_target_loss": 9904,
+          "top3_loss": 16956,
+          "cpp11_loss": 9904,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 21221,
+          "changed_targets": 117,
+          "max_target_loss": 9795,
+          "top3_loss": 16403,
+          "cpp11_loss": 9795,
+          "overlap_actual_deleted": 2714
+        },
+        {
+          "lost_pairs": 21280,
+          "changed_targets": 120,
+          "max_target_loss": 9794,
+          "top3_loss": 16746,
+          "cpp11_loss": 9794,
+          "overlap_actual_deleted": 2728
+        },
+        {
+          "lost_pairs": 19735,
+          "changed_targets": 116,
+          "max_target_loss": 9443,
+          "top3_loss": 15650,
+          "cpp11_loss": 9443,
+          "overlap_actual_deleted": 2721
+        },
+        {
+          "lost_pairs": 22256,
+          "changed_targets": 113,
+          "max_target_loss": 9937,
+          "top3_loss": 17242,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 21958,
+          "changed_targets": 110,
+          "max_target_loss": 9898,
+          "top3_loss": 17170,
+          "cpp11_loss": 9898,
+          "overlap_actual_deleted": 2728
+        },
+        {
+          "lost_pairs": 24005,
+          "changed_targets": 108,
+          "max_target_loss": 9829,
+          "top3_loss": 17097,
+          "cpp11_loss": 9829,
+          "overlap_actual_deleted": 2716
+        },
+        {
+          "lost_pairs": 20959,
+          "changed_targets": 109,
+          "max_target_loss": 9938,
+          "top3_loss": 17081,
+          "cpp11_loss": 9938,
+          "overlap_actual_deleted": 2726
+        },
+        {
+          "lost_pairs": 21115,
+          "changed_targets": 112,
+          "max_target_loss": 9933,
+          "top3_loss": 17042,
+          "cpp11_loss": 9933,
+          "overlap_actual_deleted": 2731
+        },
+        {
+          "lost_pairs": 15403,
+          "changed_targets": 112,
+          "max_target_loss": 5054,
+          "top3_loss": 11209,
+          "cpp11_loss": 5054,
+          "overlap_actual_deleted": 2726
+        },
+        {
+          "lost_pairs": 14957,
+          "changed_targets": 121,
+          "max_target_loss": 3805,
+          "top3_loss": 10041,
+          "cpp11_loss": 2909,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 20387,
+          "changed_targets": 110,
+          "max_target_loss": 9935,
+          "top3_loss": 16067,
+          "cpp11_loss": 9935,
+          "overlap_actual_deleted": 2716
+        },
+        {
+          "lost_pairs": 21553,
+          "changed_targets": 112,
+          "max_target_loss": 9829,
+          "top3_loss": 17106,
+          "cpp11_loss": 9829,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 21516,
+          "changed_targets": 109,
+          "max_target_loss": 9191,
+          "top3_loss": 16480,
+          "cpp11_loss": 9191,
+          "overlap_actual_deleted": 2731
+        },
+        {
+          "lost_pairs": 19268,
+          "changed_targets": 111,
+          "max_target_loss": 7764,
+          "top3_loss": 14802,
+          "cpp11_loss": 7764,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 22235,
+          "changed_targets": 112,
+          "max_target_loss": 9733,
+          "top3_loss": 16976,
+          "cpp11_loss": 9733,
+          "overlap_actual_deleted": 2721
+        },
+        {
+          "lost_pairs": 20186,
+          "changed_targets": 110,
+          "max_target_loss": 8309,
+          "top3_loss": 15248,
+          "cpp11_loss": 8309,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 19402,
+          "changed_targets": 120,
+          "max_target_loss": 9684,
+          "top3_loss": 15092,
+          "cpp11_loss": 9684,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 21506,
+          "changed_targets": 111,
+          "max_target_loss": 9935,
+          "top3_loss": 17220,
+          "cpp11_loss": 9935,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 20422,
+          "changed_targets": 121,
+          "max_target_loss": 8510,
+          "top3_loss": 15669,
+          "cpp11_loss": 8510,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 21396,
+          "changed_targets": 112,
+          "max_target_loss": 9237,
+          "top3_loss": 16434,
+          "cpp11_loss": 9237,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 22295,
+          "changed_targets": 111,
+          "max_target_loss": 9814,
+          "top3_loss": 17063,
+          "cpp11_loss": 9814,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 21272,
+          "changed_targets": 111,
+          "max_target_loss": 9825,
+          "top3_loss": 16748,
+          "cpp11_loss": 9825,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 21390,
+          "changed_targets": 108,
+          "max_target_loss": 9749,
+          "top3_loss": 16959,
+          "cpp11_loss": 9749,
+          "overlap_actual_deleted": 2731
+        },
+        {
+          "lost_pairs": 21797,
+          "changed_targets": 119,
+          "max_target_loss": 9815,
+          "top3_loss": 16879,
+          "cpp11_loss": 9815,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 21352,
+          "changed_targets": 110,
+          "max_target_loss": 9269,
+          "top3_loss": 16559,
+          "cpp11_loss": 9269,
+          "overlap_actual_deleted": 2714
+        },
+        {
+          "lost_pairs": 21188,
+          "changed_targets": 121,
+          "max_target_loss": 9936,
+          "top3_loss": 17174,
+          "cpp11_loss": 9936,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 20442,
+          "changed_targets": 111,
+          "max_target_loss": 8235,
+          "top3_loss": 15349,
+          "cpp11_loss": 8235,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 19735,
+          "changed_targets": 118,
+          "max_target_loss": 8288,
+          "top3_loss": 15479,
+          "cpp11_loss": 8288,
+          "overlap_actual_deleted": 2719
+        },
+        {
+          "lost_pairs": 16038,
+          "changed_targets": 119,
+          "max_target_loss": 5055,
+          "top3_loss": 12294,
+          "cpp11_loss": 5055,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 20260,
+          "changed_targets": 119,
+          "max_target_loss": 8255,
+          "top3_loss": 15407,
+          "cpp11_loss": 8255,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 20843,
+          "changed_targets": 116,
+          "max_target_loss": 9545,
+          "top3_loss": 16790,
+          "cpp11_loss": 9545,
+          "overlap_actual_deleted": 2727
+        },
+        {
+          "lost_pairs": 19393,
+          "changed_targets": 120,
+          "max_target_loss": 8994,
+          "top3_loss": 15165,
+          "cpp11_loss": 8994,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 21161,
+          "changed_targets": 121,
+          "max_target_loss": 9829,
+          "top3_loss": 17095,
+          "cpp11_loss": 9829,
+          "overlap_actual_deleted": 2721
+        },
+        {
+          "lost_pairs": 21928,
+          "changed_targets": 114,
+          "max_target_loss": 9932,
+          "top3_loss": 17141,
+          "cpp11_loss": 9932,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 21550,
+          "changed_targets": 112,
+          "max_target_loss": 9759,
+          "top3_loss": 16818,
+          "cpp11_loss": 9759,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 20404,
+          "changed_targets": 109,
+          "max_target_loss": 8276,
+          "top3_loss": 15536,
+          "cpp11_loss": 8276,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 21940,
+          "changed_targets": 110,
+          "max_target_loss": 9937,
+          "top3_loss": 17148,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 21288,
+          "changed_targets": 120,
+          "max_target_loss": 9939,
+          "top3_loss": 17081,
+          "cpp11_loss": 9939,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 21955,
+          "changed_targets": 109,
+          "max_target_loss": 9926,
+          "top3_loss": 16759,
+          "cpp11_loss": 9926,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 19996,
+          "changed_targets": 113,
+          "max_target_loss": 8111,
+          "top3_loss": 15380,
+          "cpp11_loss": 8111,
+          "overlap_actual_deleted": 2718
+        },
+        {
+          "lost_pairs": 19954,
+          "changed_targets": 121,
+          "max_target_loss": 8507,
+          "top3_loss": 15705,
+          "cpp11_loss": 8507,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 16923,
+          "changed_targets": 107,
+          "max_target_loss": 5014,
+          "top3_loss": 12282,
+          "cpp11_loss": 5014,
+          "overlap_actual_deleted": 2729
+        },
+        {
+          "lost_pairs": 20712,
+          "changed_targets": 111,
+          "max_target_loss": 9173,
+          "top3_loss": 16304,
+          "cpp11_loss": 9173,
+          "overlap_actual_deleted": 2724
+        },
+        {
+          "lost_pairs": 20295,
+          "changed_targets": 115,
+          "max_target_loss": 9937,
+          "top3_loss": 15774,
+          "cpp11_loss": 9937,
+          "overlap_actual_deleted": 2732
+        },
+        {
+          "lost_pairs": 21149,
+          "changed_targets": 108,
+          "max_target_loss": 9938,
+          "top3_loss": 16932,
+          "cpp11_loss": 9938,
+          "overlap_actual_deleted": 2730
+        },
+        {
+          "lost_pairs": 20956,
+          "changed_targets": 109,
+          "max_target_loss": 9934,
+          "top3_loss": 17183,
+          "cpp11_loss": 9934,
+          "overlap_actual_deleted": 2720
+        },
+        {
+          "lost_pairs": 19766,
+          "changed_targets": 121,
+          "max_target_loss": 8294,
+          "top3_loss": 15465,
+          "cpp11_loss": 8294,
+          "overlap_actual_deleted": 2728
+        },
+        {
+          "lost_pairs": 21272,
+          "changed_targets": 112,
+          "max_target_loss": 9275,
+          "top3_loss": 16486,
+          "cpp11_loss": 9275,
+          "overlap_actual_deleted": 2737
+        },
+        {
+          "lost_pairs": 20129,
+          "changed_targets": 116,
+          "max_target_loss": 8510,
+          "top3_loss": 15775,
+          "cpp11_loss": 8510,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 20576,
+          "changed_targets": 112,
+          "max_target_loss": 9352,
+          "top3_loss": 16537,
+          "cpp11_loss": 9352,
+          "overlap_actual_deleted": 2716
+        },
+        {
+          "lost_pairs": 22613,
+          "changed_targets": 119,
+          "max_target_loss": 9732,
+          "top3_loss": 16819,
+          "cpp11_loss": 9732,
+          "overlap_actual_deleted": 2722
+        },
+        {
+          "lost_pairs": 19909,
+          "changed_targets": 111,
+          "max_target_loss": 8216,
+          "top3_loss": 15254,
+          "cpp11_loss": 8216,
+          "overlap_actual_deleted": 2725
+        },
+        {
+          "lost_pairs": 23325,
+          "changed_targets": 109,
+          "max_target_loss": 9723,
+          "top3_loss": 16977,
+          "cpp11_loss": 9723,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 22550,
+          "changed_targets": 120,
+          "max_target_loss": 9936,
+          "top3_loss": 17201,
+          "cpp11_loss": 9936,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 21423,
+          "changed_targets": 113,
+          "max_target_loss": 9924,
+          "top3_loss": 17146,
+          "cpp11_loss": 9924,
+          "overlap_actual_deleted": 2733
+        },
+        {
+          "lost_pairs": 22062,
+          "changed_targets": 121,
+          "max_target_loss": 9826,
+          "top3_loss": 17098,
+          "cpp11_loss": 9826,
+          "overlap_actual_deleted": 2732
+        },
+        {
+          "lost_pairs": 19122,
+          "changed_targets": 109,
+          "max_target_loss": 6996,
+          "top3_loss": 14184,
+          "cpp11_loss": 6996,
+          "overlap_actual_deleted": 2717
+        },
+        {
+          "lost_pairs": 21416,
+          "changed_targets": 118,
+          "max_target_loss": 9936,
+          "top3_loss": 17221,
+          "cpp11_loss": 9936,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 21881,
+          "changed_targets": 110,
+          "max_target_loss": 9934,
+          "top3_loss": 17216,
+          "cpp11_loss": 9934,
+          "overlap_actual_deleted": 2715
+        },
+        {
+          "lost_pairs": 18998,
+          "changed_targets": 107,
+          "max_target_loss": 7818,
+          "top3_loss": 15016,
+          "cpp11_loss": 7818,
+          "overlap_actual_deleted": 2726
+        },
+        {
+          "lost_pairs": 20850,
+          "changed_targets": 111,
+          "max_target_loss": 8510,
+          "top3_loss": 15720,
+          "cpp11_loss": 8510,
+          "overlap_actual_deleted": 2723
+        },
+        {
+          "lost_pairs": 20818,
+          "changed_targets": 110,
+          "max_target_loss": 9938,
+          "top3_loss": 16959,
+          "cpp11_loss": 9938,
+          "overlap_actual_deleted": 2731
+        }
+      ]
+    }
+  },
+  "control_scope": "Descriptive edge deletion references on the fixed graph; no package failure simulation, no causal inference. Matched controls draw from ALL edges, including LinkingTo-only edges; source and target counts are matched separately, never simultaneously."
+}

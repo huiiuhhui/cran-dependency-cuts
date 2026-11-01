@@ -1,0 +1,51 @@
+{
+  "checks": {
+    "raw_source_node_names_equal_csv": true,
+    "versions_equal": true,
+    "raw_source_edges_equal_graphml": true,
+    "graphml_node_names_equal_csv": true,
+    "directed_graph": true
+  },
+  "nodes": 25529,
+  "edges": 119772,
+  "source_sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+  "outputs": {
+    "nodes.csv": {
+      "bytes": 832344,
+      "sha256": "afd4dea6e309d99171061197bf8b8cbdaa0f1dbb5130f7beb65090227572817e"
+    },
+    "declared_edges.csv": {
+      "bytes": 12476017,
+      "sha256": "e100f50aa7b36e1322286df4c10f58eff356eddbd03717d9309dab09ca78761f"
+    },
+    "typed_edges.csv": {
+      "bytes": 9287084,
+      "sha256": "8b8432bc48fdddb2a1fb387baa4ffc57e22bb9808d2cd198fae3113b2d8a1f78"
+    },
+    "cran_required_edges.csv": {
+      "bytes": 1994977,
+      "sha256": "9f5fc754585743d09abb405508b69d12eb4e31c33473f8989969eccdefe331ae"
+    },
+    "cran_required.graphml": {
+      "bytes": 21738554,
+      "sha256": "bbfcb104aabfcc427aa613e71e18b68e02fa17cf42a570e4d3d548bfc34db8b5"
+    },
+    "cran_load_namespace_edges.csv": {
+      "bytes": 1936182,
+      "sha256": "7ce16fddef2d9beb9b4bc545d994b4a6e160b1c7182099252ec4a573f9d0ff8e"
+    },
+    "required_boundary_edges.csv": {
+      "bytes": 1464039,
+      "sha256": "1066d376183d8e012e7cd31db39a7353d9e32ad4535e66083e274b46388e48d0"
+    },
+    "r_runtime_requirements.csv": {
+      "bytes": 902331,
+      "sha256": "a383d6c56c26c1a6b090ac6495d21b94752d6a4859a3a342af1549444ecffc0d"
+    },
+    "index_path_variants.json": {
+      "bytes": 11422,
+      "sha256": "56852f904ba112765a67271c8a190837939b2381aa6cc4d061e25301aa3f6c06"
+    }
+  },
+  "scope": "Data and graph construction audit only; no substantive network analysis"
+}
