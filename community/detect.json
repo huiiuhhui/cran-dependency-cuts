@@ -1,0 +1,158 @@
+{
+  "graph_scope": "主图（Depends + Imports + LinkingTo）的无向投影",
+  "resolution": 1.0,
+  "seed": 20261129,
+  "n_nodes": 22510,
+  "n_directed_edges": 119772,
+  "n_undirected_edges": 119772,
+  "n_communities": 58,
+  "modularity": 0.4083,
+  "largest_community_size": 5235,
+  "largest_community_share": 0.2326,
+  "largest_community_hub": "dplyr",
+  "sizes_top20": [
+    {
+      "community": 0,
+      "size": 5235,
+      "hub": "dplyr",
+      "hub_degree": 5094
+    },
+    {
+      "community": 1,
+      "size": 3391,
+      "hub": "MASS",
+      "hub_degree": 2178
+    },
+    {
+      "community": 2,
+      "size": 3091,
+      "hub": "Rcpp",
+      "hub_degree": 3425
+    },
+    {
+      "community": 3,
+      "size": 2703,
+      "hub": "foreach",
+      "hub_degree": 934
+    },
+    {
+      "community": 4,
+      "size": 2166,
+      "hub": "ggplot2",
+      "hub_degree": 5014
+    },
+    {
+      "community": 5,
+      "size": 2067,
+      "hub": "shiny",
+      "hub_degree": 1172
+    },
+    {
+      "community": 6,
+      "size": 1072,
+      "hub": "data.table",
+      "hub_degree": 1679
+    },
+    {
+      "community": 7,
+      "size": 836,
+      "hub": "sf",
+      "hub_degree": 898
+    },
+    {
+      "community": 8,
+      "size": 741,
+      "hub": "png",
+      "hub_degree": 177
+    },
+    {
+      "community": 9,
+      "size": 620,
+      "hub": "zoo",
+      "hub_degree": 460
+    },
+    {
+      "community": 10,
+      "size": 342,
+      "hub": "ape",
+      "hub_degree": 304
+    },
+    {
+      "community": 11,
+      "size": 58,
+      "hub": "cpp11",
+      "hub_degree": 118
+    },
+    {
+      "community": 12,
+      "size": 41,
+      "hub": "pedtools",
+      "hub_degree": 22
+    },
+    {
+      "community": 13,
+      "size": 11,
+      "hub": "exactci",
+      "hub_degree": 8
+    },
+    {
+      "community": 14,
+      "size": 11,
+      "hub": "escalation",
+      "hub_degree": 21
+    },
+    {
+      "community": 15,
+      "size": 9,
+      "hub": "tidyweather",
+      "hub_degree": 12
+    },
+    {
+      "community": 16,
+      "size": 8,
+      "hub": "SNFtool",
+      "hub_degree": 5
+    },
+    {
+      "community": 17,
+      "size": 5,
+      "hub": "tractor.base",
+      "hub_degree": 4
+    },
+    {
+      "community": 18,
+      "size": 5,
+      "hub": "rebus.base",
+      "hub_degree": 4
+    },
+    {
+      "community": 19,
+      "size": 5,
+      "hub": "FMC",
+      "hub_degree": 4
+    }
+  ],
+  "stability": {
+    "n_extra_seeds": 3,
+    "ari_mean": 0.579,
+    "ari_min": 0.5625,
+    "runs": [
+      {
+        "seed": 20261130,
+        "n_communities": 68,
+        "ari_vs_main": 0.5898
+      },
+      {
+        "seed": 20261131,
+        "n_communities": 67,
+        "ari_vs_main": 0.5625
+      },
+      {
+        "seed": 20261132,
+        "n_communities": 60,
+        "ari_vs_main": 0.5848
+      }
+    ]
+  },
+  "runtime_seconds": 25.0
+}

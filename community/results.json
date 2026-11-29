@@ -1,0 +1,709 @@
+{
+  "seed": 20261129,
+  "n_random": 10000,
+  "graph": {
+    "n_nodes": 22510,
+    "n_edges": 119772,
+    "n_isolated_outside_edges": 3019
+  },
+  "community": {
+    "n_communities": 58,
+    "largest_size": 5235,
+    "largest_hub": "dplyr",
+    "top11": [
+      {
+        "community": 0,
+        "size": 5235,
+        "hub": "dplyr"
+      },
+      {
+        "community": 1,
+        "size": 3391,
+        "hub": "MASS"
+      },
+      {
+        "community": 2,
+        "size": 3091,
+        "hub": "Rcpp"
+      },
+      {
+        "community": 3,
+        "size": 2703,
+        "hub": "foreach"
+      },
+      {
+        "community": 4,
+        "size": 2166,
+        "hub": "ggplot2"
+      },
+      {
+        "community": 5,
+        "size": 2067,
+        "hub": "shiny"
+      },
+      {
+        "community": 6,
+        "size": 1072,
+        "hub": "data.table"
+      },
+      {
+        "community": 7,
+        "size": 836,
+        "hub": "sf"
+      },
+      {
+        "community": 8,
+        "size": 741,
+        "hub": "png"
+      },
+      {
+        "community": 9,
+        "size": 620,
+        "hub": "zoo"
+      },
+      {
+        "community": 10,
+        "size": 342,
+        "hub": "ape"
+      }
+    ]
+  },
+  "key_edges": {
+    "n": 20,
+    "cross": 5,
+    "same": 15,
+    "cross_rate": 0.25,
+    "details": [
+      {
+        "edge": "ggplot2->scales",
+        "source": "ggplot2",
+        "target": "scales",
+        "cum_loss": 17326,
+        "single_loss": 17326,
+        "source_community": 4,
+        "target_community": 4,
+        "source_hub": "ggplot2",
+        "target_hub": "ggplot2",
+        "source_community_size": 2166,
+        "target_community_size": 2166,
+        "source_inner_out_degree": 2,
+        "target_inner_in_degree": 266,
+        "cross": false
+      },
+      {
+        "edge": "rmarkdown->bslib",
+        "source": "rmarkdown",
+        "target": "bslib",
+        "cum_loss": 30567,
+        "single_loss": 13098,
+        "source_community": 5,
+        "target_community": 5,
+        "source_hub": "shiny",
+        "target_hub": "shiny",
+        "source_community_size": 2067,
+        "target_community_size": 2067,
+        "source_inner_out_degree": 9,
+        "target_inner_in_degree": 128,
+        "cross": false
+      },
+      {
+        "edge": "car->pbkrtest",
+        "source": "car",
+        "target": "pbkrtest",
+        "cum_loss": 43657,
+        "single_loss": 13090,
+        "source_community": 1,
+        "target_community": 1,
+        "source_hub": "MASS",
+        "target_hub": "MASS",
+        "source_community_size": 3391,
+        "target_community_size": 3391,
+        "source_inner_out_degree": 8,
+        "target_inner_in_degree": 10,
+        "cross": false
+      },
+      {
+        "edge": "ggplot2->isoband",
+        "source": "ggplot2",
+        "target": "isoband",
+        "cum_loss": 53292,
+        "single_loss": 9717,
+        "source_community": 4,
+        "target_community": 7,
+        "source_hub": "ggplot2",
+        "target_hub": "sf",
+        "source_community_size": 2166,
+        "target_community_size": 836,
+        "source_inner_out_degree": 2,
+        "target_inner_in_degree": 5,
+        "cross": true
+      },
+      {
+        "edge": "pillar->utf8",
+        "source": "pillar",
+        "target": "utf8",
+        "cum_loss": 61486,
+        "single_loss": 8362,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 6,
+        "target_inner_in_degree": 9,
+        "cross": false
+      },
+      {
+        "edge": "caret->recipes",
+        "source": "caret",
+        "target": "recipes",
+        "cum_loss": 69551,
+        "single_loss": 7085,
+        "source_community": 3,
+        "target_community": 0,
+        "source_hub": "foreach",
+        "target_hub": "dplyr",
+        "source_community_size": 2703,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 5,
+        "target_inner_in_degree": 46,
+        "cross": true
+      },
+      {
+        "edge": "readr->vroom",
+        "source": "readr",
+        "target": "vroom",
+        "cum_loss": 76502,
+        "single_loss": 6951,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 10,
+        "target_inner_in_degree": 30,
+        "cross": false
+      },
+      {
+        "edge": "shiny->bslib",
+        "source": "shiny",
+        "target": "bslib",
+        "cum_loss": 82536,
+        "single_loss": null,
+        "source_community": 5,
+        "target_community": 5,
+        "source_hub": "shiny",
+        "target_hub": "shiny",
+        "source_community_size": 2067,
+        "target_community_size": 2067,
+        "source_inner_out_degree": 10,
+        "target_inner_in_degree": 128,
+        "cross": false
+      },
+      {
+        "edge": "openssl->askpass",
+        "source": "openssl",
+        "target": "askpass",
+        "cum_loss": 88255,
+        "single_loss": 5719,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 1,
+        "target_inner_in_degree": 14,
+        "cross": false
+      },
+      {
+        "edge": "ggplot2->S7",
+        "source": "ggplot2",
+        "target": "S7",
+        "cum_loss": 93926,
+        "single_loss": 5838,
+        "source_community": 4,
+        "target_community": 0,
+        "source_hub": "ggplot2",
+        "target_hub": "dplyr",
+        "source_community_size": 2166,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 2,
+        "target_inner_in_degree": 66,
+        "cross": true
+      },
+      {
+        "edge": "ggpubr->rstatix",
+        "source": "ggpubr",
+        "target": "rstatix",
+        "cum_loss": 99357,
+        "single_loss": 8418,
+        "source_community": 4,
+        "target_community": 0,
+        "source_hub": "ggplot2",
+        "target_hub": "dplyr",
+        "source_community_size": 2166,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 6,
+        "target_inner_in_degree": 18,
+        "cross": true
+      },
+      {
+        "edge": "htmlwidgets->rmarkdown",
+        "source": "htmlwidgets",
+        "target": "rmarkdown",
+        "cum_loss": 104745,
+        "single_loss": 11898,
+        "source_community": 5,
+        "target_community": 5,
+        "source_hub": "shiny",
+        "target_hub": "shiny",
+        "source_community_size": 2067,
+        "target_community_size": 2067,
+        "source_inner_out_degree": 4,
+        "target_inner_in_degree": 240,
+        "cross": false
+      },
+      {
+        "edge": "stringr->stringi",
+        "source": "stringr",
+        "target": "stringi",
+        "cum_loss": 110098,
+        "single_loss": 5544,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 7,
+        "target_inner_in_degree": 249,
+        "cross": false
+      },
+      {
+        "edge": "sf->classInt",
+        "source": "sf",
+        "target": "classInt",
+        "cum_loss": 115203,
+        "single_loss": null,
+        "source_community": 7,
+        "target_community": 3,
+        "source_hub": "sf",
+        "target_hub": "foreach",
+        "source_community_size": 836,
+        "target_community_size": 2703,
+        "source_inner_out_degree": 2,
+        "target_inner_in_degree": 9,
+        "cross": true
+      },
+      {
+        "edge": "tibble->pkgconfig",
+        "source": "tibble",
+        "target": "pkgconfig",
+        "cum_loss": 120269,
+        "single_loss": null,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 7,
+        "target_inner_in_degree": 6,
+        "cross": false
+      },
+      {
+        "edge": "htmlwidgets->knitr",
+        "source": "htmlwidgets",
+        "target": "knitr",
+        "cum_loss": 125214,
+        "single_loss": null,
+        "source_community": 5,
+        "target_community": 5,
+        "source_hub": "shiny",
+        "target_hub": "shiny",
+        "source_community_size": 2067,
+        "target_community_size": 2067,
+        "source_inner_out_degree": 4,
+        "target_inner_in_degree": 265,
+        "cross": false
+      },
+      {
+        "edge": "dplyr->generics",
+        "source": "dplyr",
+        "target": "generics",
+        "cum_loss": 129592,
+        "single_loss": null,
+        "source_community": 0,
+        "target_community": 0,
+        "source_hub": "dplyr",
+        "target_hub": "dplyr",
+        "source_community_size": 5235,
+        "target_community_size": 5235,
+        "source_inner_out_degree": 10,
+        "target_inner_in_degree": 131,
+        "cross": false
+      },
+      {
+        "edge": "ggplot2->gtable",
+        "source": "ggplot2",
+        "target": "gtable",
+        "cum_loss": 133621,
+        "single_loss": null,
+        "source_community": 4,
+        "target_community": 4,
+        "source_hub": "ggplot2",
+        "target_hub": "ggplot2",
+        "source_community_size": 2166,
+        "target_community_size": 2166,
+        "source_inner_out_degree": 2,
+        "target_inner_in_degree": 45,
+        "cross": false
+      },
+      {
+        "edge": "scales->labeling",
+        "source": "scales",
+        "target": "labeling",
+        "cum_loss": 137418,
+        "single_loss": 7316,
+        "source_community": 4,
+        "target_community": 4,
+        "source_hub": "ggplot2",
+        "target_hub": "ggplot2",
+        "source_community_size": 2166,
+        "target_community_size": 2166,
+        "source_inner_out_degree": 3,
+        "target_inner_in_degree": 7,
+        "cross": false
+      },
+      {
+        "edge": "fda->fds",
+        "source": "fda",
+        "target": "fds",
+        "cum_loss": 140658,
+        "single_loss": null,
+        "source_community": 1,
+        "target_community": 1,
+        "source_hub": "MASS",
+        "target_hub": "MASS",
+        "source_community_size": 3391,
+        "target_community_size": 3391,
+        "source_inner_out_degree": 1,
+        "target_inner_in_degree": 2,
+        "cross": false
+      }
+    ]
+  },
+  "baselines": {
+    "all_edges_cross_rate": 0.4223,
+    "random20": {
+      "mean": 8.48,
+      "p2_5": 4,
+      "p50": 8,
+      "p97_5": 13,
+      "max": 17,
+      "p_value": 0.9679032096790321,
+      "p_value_low": 0.0859
+    },
+    "degree_matched20": {
+      "mean": 7.96,
+      "p2_5": 4,
+      "p50": 8,
+      "p97_5": 12,
+      "max": 17,
+      "p_value": 0.9486051394860514,
+      "p_value_low": 0.128,
+      "target_degree_bins": {
+        "101+": 8,
+        "11-30": 5,
+        "31-100": 5,
+        "6-10": 1,
+        "3-5": 1
+      }
+    }
+  },
+  "cross_edge_profile": {
+    "n_cross_edges": 50585,
+    "n_inner_edges": 69187,
+    "cross_target_degree_median": 507,
+    "inner_target_degree_median": 391,
+    "cross_source_degree_median": 10,
+    "inner_source_degree_median": 8,
+    "cross_target_in_top20_share": 0.3911,
+    "inner_target_in_top20_share": 0.3625,
+    "top20_hubs": [
+      "dplyr",
+      "ggplot2",
+      "rlang",
+      "Rcpp",
+      "tibble",
+      "tidyr",
+      "stringr",
+      "magrittr",
+      "MASS",
+      "purrr",
+      "cli",
+      "jsonlite",
+      "data.table",
+      "Matrix",
+      "RcppArmadillo",
+      "shiny",
+      "scales",
+      "httr",
+      "glue",
+      "foreach"
+    ]
+  },
+  "key_edge_hit_rate": {
+    "cross_edges": 50585,
+    "cross_key_edges": 5,
+    "inner_edges": 69187,
+    "inner_key_edges": 15,
+    "cross_rate_per_10k": 0.988,
+    "inner_rate_per_10k": 2.168,
+    "ratio": 2.19
+  },
+  "top_community_edge_pairs": [
+    {
+      "communities": [
+        0,
+        5
+      ],
+      "hubs": [
+        "dplyr",
+        "shiny"
+      ],
+      "n_edges": 5956
+    },
+    {
+      "communities": [
+        0,
+        4
+      ],
+      "hubs": [
+        "dplyr",
+        "ggplot2"
+      ],
+      "n_edges": 4494
+    },
+    {
+      "communities": [
+        1,
+        2
+      ],
+      "hubs": [
+        "MASS",
+        "Rcpp"
+      ],
+      "n_edges": 2702
+    },
+    {
+      "communities": [
+        1,
+        3
+      ],
+      "hubs": [
+        "MASS",
+        "foreach"
+      ],
+      "n_edges": 2684
+    },
+    {
+      "communities": [
+        0,
+        6
+      ],
+      "hubs": [
+        "dplyr",
+        "data.table"
+      ],
+      "n_edges": 2413
+    },
+    {
+      "communities": [
+        0,
+        2
+      ],
+      "hubs": [
+        "dplyr",
+        "Rcpp"
+      ],
+      "n_edges": 2270
+    },
+    {
+      "communities": [
+        2,
+        3
+      ],
+      "hubs": [
+        "Rcpp",
+        "foreach"
+      ],
+      "n_edges": 2251
+    },
+    {
+      "communities": [
+        0,
+        3
+      ],
+      "hubs": [
+        "dplyr",
+        "foreach"
+      ],
+      "n_edges": 2164
+    },
+    {
+      "communities": [
+        0,
+        1
+      ],
+      "hubs": [
+        "dplyr",
+        "MASS"
+      ],
+      "n_edges": 2044
+    },
+    {
+      "communities": [
+        3,
+        4
+      ],
+      "hubs": [
+        "foreach",
+        "ggplot2"
+      ],
+      "n_edges": 2043
+    }
+  ],
+  "seed_stability": [
+    {
+      "seed": 20261130,
+      "cross": 6
+    },
+    {
+      "seed": 20261131,
+      "cross": 5
+    },
+    {
+      "seed": 20261132,
+      "cross": 4
+    },
+    {
+      "seed": 20261133,
+      "cross": 6
+    },
+    {
+      "seed": 20261134,
+      "cross": 5
+    },
+    {
+      "seed": 20261135,
+      "cross": 7
+    },
+    {
+      "seed": 20261136,
+      "cross": 5
+    },
+    {
+      "seed": 20261137,
+      "cross": 5
+    },
+    {
+      "seed": 20261138,
+      "cross": 5
+    },
+    {
+      "seed": 20261139,
+      "cross": 5
+    }
+  ],
+  "side_graph": {
+    "n_nodes": 22466,
+    "n_edges": 116723,
+    "n_communities": 59,
+    "all_edges_cross_rate": 0.3898,
+    "key_edges_in_graph": 20,
+    "key_edges_cross": 6,
+    "key_edges_cross_rate": 0.3
+  },
+  "resolution_sensitivity": [
+    {
+      "resolution": 0.5,
+      "n_communities": 76,
+      "all_edges_cross_rate": 0.1509,
+      "key_edges_cross": 1,
+      "key_edges_cross_rate": 0.05,
+      "random20_mean": 2.98,
+      "random20_p2_5": 0,
+      "random20_p97_5": 6
+    },
+    {
+      "resolution": 1.0,
+      "n_communities": 58,
+      "all_edges_cross_rate": 0.4223,
+      "key_edges_cross": 5,
+      "key_edges_cross_rate": 0.25,
+      "random20_mean": 8.49,
+      "random20_p2_5": 4,
+      "random20_p97_5": 13
+    },
+    {
+      "resolution": 2.0,
+      "n_communities": 83,
+      "all_edges_cross_rate": 0.6179,
+      "key_edges_cross": 8,
+      "key_edges_cross_rate": 0.4,
+      "random20_mean": 12.4,
+      "random20_p2_5": 8,
+      "random20_p97_5": 16
+    }
+  ],
+  "top_community_pairs": [
+    {
+      "communities": [
+        0,
+        4
+      ],
+      "hubs": [
+        "dplyr",
+        "ggplot2"
+      ],
+      "count": 2
+    },
+    {
+      "communities": [
+        4,
+        7
+      ],
+      "hubs": [
+        "ggplot2",
+        "sf"
+      ],
+      "count": 1
+    },
+    {
+      "communities": [
+        0,
+        3
+      ],
+      "hubs": [
+        "dplyr",
+        "foreach"
+      ],
+      "count": 1
+    },
+    {
+      "communities": [
+        3,
+        7
+      ],
+      "hubs": [
+        "foreach",
+        "sf"
+      ],
+      "count": 1
+    }
+  ]
+}
