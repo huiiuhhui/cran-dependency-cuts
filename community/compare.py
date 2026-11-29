@@ -207,7 +207,8 @@ def main():
         return values[index]
 
     def p_value(values, observed):
-        return (sum(1 for x in values if x >= observed) + 1) / (len(values) + 1)
+        # 单侧检验：关键边的跨社区数是否低于随机基线。
+        return (sum(1 for x in values if x <= observed) + 1) / (len(values) + 1)
 
     # 不同随机种子下的划分稳定性：关键边跨社区数
     seed_cross = []
@@ -306,8 +307,7 @@ def main():
                 "p97_5": quantile(random_cross, 0.975),
                 "max": random_cross[-1],
                 "p_value": p_value(random_cross, cross_count),
-                "p_value_low": round(
-                    (sum(1 for x in random_cross if x <= cross_count) + 1) / (len(random_cross) + 1), 4),
+                "p_value_low": round(p_value(random_cross, cross_count), 4),
             },
             "degree_matched20": {
                 "mean": round(sum(matched_cross) / len(matched_cross), 2),
@@ -316,8 +316,7 @@ def main():
                 "p97_5": quantile(matched_cross, 0.975),
                 "max": matched_cross[-1],
                 "p_value": p_value(matched_cross, cross_count),
-                "p_value_low": round(
-                    (sum(1 for x in matched_cross if x <= cross_count) + 1) / (len(matched_cross) + 1), 4),
+                "p_value_low": round(p_value(matched_cross, cross_count), 4),
                 "target_degree_bins": dict(need),
             },
         },

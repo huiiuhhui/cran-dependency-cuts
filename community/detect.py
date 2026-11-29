@@ -105,12 +105,14 @@ def main():
         print("  seed=%d：%d 个社区，ARI=%.4f" % (
             other_seed, len(other_parts), value))
 
-    # 社区大小与代表包（社区内度数最大的包）
+    # 社区大小与代表包（该社区中全图无向度数最大的包，同度时按包名排序）
     size_by_label = Counter(labels.values())
     hub_by_label = {}
     for node, label in labels.items():
         degree = undirected.degree(node)
-        if label not in hub_by_label or degree > hub_by_label[label][1]:
+        if (label not in hub_by_label
+                or degree > hub_by_label[label][1]
+                or (degree == hub_by_label[label][1] and node < hub_by_label[label][0])):
             hub_by_label[label] = (node, degree)
 
     ordered = sorted(size_by_label.items(), key=lambda kv: (-kv[1], kv[0]))
@@ -138,7 +140,7 @@ def main():
         writer.writeheader()
         writer.writerows(rows)
 
-    modularity = nx.community.modularity(undirected, parts)
+    modularity = nx.community.modularity(undirected, parts, resolution=args.resolution)
     largest_label = ordered[0][0]
     largest_size = ordered[0][1]
 

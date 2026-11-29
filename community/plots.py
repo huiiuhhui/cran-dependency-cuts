@@ -13,6 +13,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+from compare import build_digraph
+
 try:
     sys.stdout.reconfigure(encoding="utf-8")
 except Exception:
@@ -52,12 +54,8 @@ def load_labels():
 
 
 def load_edges():
-    edges = []
-    with open(os.path.join(ROOT, "cran_required_edges.csv"), newline="",
-              encoding="utf-8") as handle:
-        for row in csv.DictReader(handle):
-            edges.append((row["source"], row["target"]))
-    return edges
+    # 与 compare.py 使用相同的边顺序，使随机抽样与结果文件一致。
+    return list(build_digraph("cran_required_edges.csv").edges())
 
 
 def fig_cross_rate(res, labels, edges):
@@ -91,11 +89,11 @@ def fig_cross_rate(res, labels, edges):
                 ha="center", va="bottom", fontsize=10)
     ax.set_ylim(0, 78)
     ax.set_ylabel("跨社区（生态圈）的连接比例")
-    ax.set_title("关键连接的跨圈比例低于随机水平", fontsize=12)
+    ax.set_title("关键连接的跨圈比例低于随机均值", fontsize=12)
     ax.grid(axis="y", alpha=0.25)
 
     ax = axes[1]
-    ax.hist(random_counts, bins=range(0, 22), color="#9aa7b4", edgecolor="white",
+    ax.hist(random_counts, bins=[x - 0.5 for x in range(22)], color="#9aa7b4", edgecolor="white",
             alpha=0.9, label="随机抽 20 条")
     observed = res["key_edges"]["cross"]
     ax.axvline(observed, color=CROSS, linewidth=2.2, label="关键 20 条：%d 条跨圈" % observed)
@@ -185,7 +183,7 @@ def fig_resolution(res):
     ax.set_xlabel("Louvain 分辨率参数")
     ax.set_ylabel("跨社区条数（20 条中）")
     ax.set_ylim(0, 18)
-    ax.set_title("换分辨率也一致：关键连接始终比随机更少跨圈", fontsize=12)
+    ax.set_title("三个分辨率下，关键连接跨圈数均低于随机均值", fontsize=12)
     ax.legend(frameon=False, fontsize=9)
     ax.grid(alpha=0.25)
     fig.tight_layout()
@@ -204,7 +202,7 @@ def fig_community_pairs(res):
     ax.set_yticks(range(len(pairs)))
     ax.set_yticklabels(names)
     ax.set_xlabel("跨社区边数")
-    ax.set_title("跨圈连接集中在生态圈之间的公共依赖通道", fontsize=12)
+    ax.set_title("跨社区边数最多的八组社区对", fontsize=12)
     for index, value in enumerate(counts):
         ax.text(value + 60, index, "{:,}".format(value), va="center", fontsize=9)
     ax.set_xlim(0, max(counts) * 1.14)
