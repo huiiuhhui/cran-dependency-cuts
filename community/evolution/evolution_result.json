@@ -1,0 +1,293 @@
+{
+  "method": "三份冻结快照按同一口径建图；新包=晚快照有而早快照无；只看新包连向早快照已存在包的边；hub 用早快照入度定义，避免循环论证；置换检验 2000 次。",
+  "snapshot_fingerprints": {
+    "2021": {
+      "sha256": "5c07836f9815be3af3bd3a9563ceb42c2692cb9761ef58f11ba94f0141a3db4d",
+      "bytes": 743375,
+      "records": 18389,
+      "path_excluded": 32,
+      "unparsed": 0
+    },
+    "2023": {
+      "sha256": "b9a1889d3c203e5c3e92a18e343312c333b50a89a6aaf30222b443b5fb17e82e",
+      "bytes": 864355,
+      "records": 19978,
+      "path_excluded": 15,
+      "unparsed": 0
+    },
+    "2026": {
+      "sha256": "21b2dfa1449b43d86172975770fb34f8fb661cb9378cc929fec6d2d56c800006",
+      "bytes": 1958416,
+      "records": 25559,
+      "path_excluded": 30,
+      "unparsed": 0
+    }
+  },
+  "overview": {
+    "2021": {
+      "nodes": 18357,
+      "edges": 71885,
+      "mean_indeg": 3.916,
+      "median_indeg": 0,
+      "p90_indeg": 3,
+      "p99_indeg": 57,
+      "max_indeg": 2641,
+      "top1pct_share": 71.1,
+      "top10pct_share": 95.05,
+      "isolated_as_target": 13816,
+      "indeg_hist": {
+        "0": 13816,
+        "1": 1925,
+        "2": 710,
+        "3": 402,
+        "4": 251,
+        "5": 174,
+        "6": 139,
+        "7": 87,
+        "8": 82,
+        "9": 57,
+        "10": 52,
+        "11": 44,
+        "12": 34,
+        "13": 32,
+        "14": 30
+      }
+    },
+    "2023": {
+      "nodes": 19963,
+      "edges": 86706,
+      "mean_indeg": 4.343,
+      "median_indeg": 0,
+      "p90_indeg": 3,
+      "p99_indeg": 58,
+      "max_indeg": 3418,
+      "top1pct_share": 72.84,
+      "top10pct_share": 95.33,
+      "isolated_as_target": 14956,
+      "indeg_hist": {
+        "0": 14956,
+        "1": 2088,
+        "2": 810,
+        "3": 452,
+        "4": 286,
+        "5": 177,
+        "6": 124,
+        "7": 93,
+        "8": 93,
+        "9": 77,
+        "10": 57,
+        "11": 41,
+        "12": 44,
+        "13": 44,
+        "14": 32
+      }
+    },
+    "2026": {
+      "nodes": 25529,
+      "edges": 119772,
+      "mean_indeg": 4.692,
+      "median_indeg": 0,
+      "p90_indeg": 2,
+      "p99_indeg": 55,
+      "max_indeg": 5083,
+      "top1pct_share": 77.05,
+      "top10pct_share": 96.37,
+      "isolated_as_target": 19532,
+      "indeg_hist": {
+        "0": 19532,
+        "1": 2543,
+        "2": 972,
+        "3": 506,
+        "4": 326,
+        "5": 228,
+        "6": 148,
+        "7": 122,
+        "8": 104,
+        "9": 92,
+        "10": 70,
+        "11": 55,
+        "12": 35,
+        "13": 37,
+        "14": 33
+      }
+    }
+  },
+  "evolution": [
+    {
+      "window": "2021→2023",
+      "early_nodes": 18357,
+      "early_edges": 71885,
+      "late_nodes": 19963,
+      "late_edges": 86706,
+      "new_packages": 4103,
+      "new_to_old_edges": 22161,
+      "new_edges_per_new_package": 5.401,
+      "obs_target_mean_indeg": 680.715,
+      "uniform_baseline_mean_indeg": 3.916,
+      "pa_baseline_mean_indeg": 624.814,
+      "obs_over_uniform": 173.83,
+      "top10_hit_rate_pct": 93.0,
+      "uniform_top10_expect_pct": 10.0,
+      "permutation_null_mean_pct": 9.99,
+      "permutation_null_sd": 0.209,
+      "permutation_p": 0.0005,
+      "seed_stability_p": [
+        0.0005,
+        0.0005,
+        0.0005,
+        0.0005,
+        0.0005
+      ],
+      "top_targets": [
+        {
+          "package": "dplyr",
+          "new_links": 1086,
+          "indeg_early": 2415
+        },
+        {
+          "package": "ggplot2",
+          "new_links": 1002,
+          "indeg_early": 2641
+        },
+        {
+          "package": "rlang",
+          "new_links": 705,
+          "indeg_early": 1351
+        },
+        {
+          "package": "magrittr",
+          "new_links": 581,
+          "indeg_early": 1575
+        },
+        {
+          "package": "tidyr",
+          "new_links": 571,
+          "indeg_early": 1086
+        },
+        {
+          "package": "Rcpp",
+          "new_links": 543,
+          "indeg_early": 2426
+        },
+        {
+          "package": "stringr",
+          "new_links": 525,
+          "indeg_early": 1308
+        },
+        {
+          "package": "purrr",
+          "new_links": 479,
+          "indeg_early": 1036
+        },
+        {
+          "package": "tibble",
+          "new_links": 472,
+          "indeg_early": 1201
+        },
+        {
+          "package": "data.table",
+          "new_links": 345,
+          "indeg_early": 983
+        },
+        {
+          "package": "MASS",
+          "new_links": 341,
+          "indeg_early": 1702
+        },
+        {
+          "package": "jsonlite",
+          "new_links": 288,
+          "indeg_early": 963
+        }
+      ]
+    },
+    {
+      "window": "2023→2026",
+      "early_nodes": 19963,
+      "early_edges": 86706,
+      "late_nodes": 25529,
+      "late_edges": 119772,
+      "new_packages": 8189,
+      "new_to_old_edges": 42036,
+      "new_edges_per_new_package": 5.133,
+      "obs_target_mean_indeg": 910.325,
+      "uniform_baseline_mean_indeg": 4.343,
+      "pa_baseline_mean_indeg": 812.509,
+      "obs_over_uniform": 209.61,
+      "top10_hit_rate_pct": 94.04,
+      "uniform_top10_expect_pct": 10.0,
+      "permutation_null_mean_pct": 10.0,
+      "permutation_null_sd": 0.152,
+      "permutation_p": 0.0005,
+      "seed_stability_p": [
+        0.0005,
+        0.0005,
+        0.0005,
+        0.0005,
+        0.0005
+      ],
+      "top_targets": [
+        {
+          "package": "dplyr",
+          "new_links": 2228,
+          "indeg_early": 3283
+        },
+        {
+          "package": "ggplot2",
+          "new_links": 2011,
+          "indeg_early": 3418
+        },
+        {
+          "package": "rlang",
+          "new_links": 1880,
+          "indeg_early": 2083
+        },
+        {
+          "package": "tidyr",
+          "new_links": 1096,
+          "indeg_early": 1579
+        },
+        {
+          "package": "tibble",
+          "new_links": 1086,
+          "indeg_early": 1566
+        },
+        {
+          "package": "Rcpp",
+          "new_links": 1065,
+          "indeg_early": 2744
+        },
+        {
+          "package": "cli",
+          "new_links": 1039,
+          "indeg_early": 551
+        },
+        {
+          "package": "purrr",
+          "new_links": 862,
+          "indeg_early": 1445
+        },
+        {
+          "package": "stringr",
+          "new_links": 828,
+          "indeg_early": 1691
+        },
+        {
+          "package": "jsonlite",
+          "new_links": 742,
+          "indeg_early": 1138
+        },
+        {
+          "package": "magrittr",
+          "new_links": 700,
+          "indeg_early": 1949
+        },
+        {
+          "package": "MASS",
+          "new_links": 563,
+          "indeg_early": 1864
+        }
+      ]
+    }
+  ]
+}
